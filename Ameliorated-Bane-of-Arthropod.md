@@ -26,5 +26,10 @@ An improved Version of the Vanilla "Bane of Arthropod" Enchantment, with increas
 
 ***
 
+### Incompatible:
+Sharpness, Smite, Ameliorated Smite
+
+***
+
 ### Special Notes:
 N/A
