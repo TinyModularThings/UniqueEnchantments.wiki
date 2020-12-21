@@ -31,4 +31,5 @@ Swift Blade
 
 ### Special Notes:
 This is BONUS Damage
+
 AttackSpeedComparison should not be set lower than 0.639
