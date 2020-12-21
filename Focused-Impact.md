@@ -24,6 +24,11 @@ The lower the Attack Speed of your Weapon, the higher the Damage it deals.
 
 ***
 
+### Incompatible:
+Swift Blade
+
+*** 
+
 ### Special Notes:
 This is BONUS Damage
 AttackSpeedComparison should not be set lower than 0.639
