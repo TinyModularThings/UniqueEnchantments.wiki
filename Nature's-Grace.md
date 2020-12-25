@@ -23,7 +23,7 @@ Standing near Flowers or Leaves will restore Health over time, as long as the Pl
 | ---                    | :-:         |
 | BaseHealing            | 0.2         |
 | BonusHealingPerLvL     | 0.4         |
-| BaseDuration           | 100ticks    |
+| BaseDuration           | 100         |
 
 ***
 
@@ -32,5 +32,5 @@ Ares Blessing
 
 *** 
 
-### Special Notes:
-N/A
+### Special Notes:  
+Frequency is in seconds.
