@@ -1,0 +1,33 @@
+## Effect:
+Dieing while having this Curse in your inventory will cause you to lose 1 Max HP.
+
+Lost HP will be granted back, as long as this Enchantment is on an active Slot.
+
+***
+
+|             |                  |
+| ---         | :-:              |
+| Max. Level: | 1                |
+| Treasure:   | No : Curse       |
+| Rarity:     | Uncommon         |
+| Equipable:  | Any              |
+
+***
+
+### Formula: 
+
+N/A
+
+|                        |             |
+| ---                    | :-:         |
+| N/A                    | N/A         |
+
+***
+
+### Incompatible:
+N/A
+
+*** 
+
+### Special Notes:
+N/A
