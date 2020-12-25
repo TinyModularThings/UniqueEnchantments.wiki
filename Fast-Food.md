@@ -28,7 +28,7 @@ Living Animals/Passives wont drop anything but therefore replenish Hunger.
 ***
 
 ### Incompatible:
-Looting
+Looting, Sage's Blessing
 
 *** 
 
