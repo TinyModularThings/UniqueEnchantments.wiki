@@ -23,7 +23,7 @@ N/A
 ***
 
 ### Incompatible:
-N/A
+Treasurer's Eyes
 
 *** 
 
