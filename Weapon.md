@@ -1,5 +1,10 @@
 ## Weapon Category
 
+***
+
+Enchantments in this Category are mostly straight up, Offensive Enchantments as fitting for Weapons.  
+However their Methods giving you that boost differs.
+  
 A List of Enchantments of Weapon Category:  
 [[Alchemist's Grace]]  
 [[Ameliorated Bane of Arthropod]]  
