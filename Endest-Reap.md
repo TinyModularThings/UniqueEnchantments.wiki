@@ -34,3 +34,4 @@ Sharpness, Spartan Weapon, Sage's Blessing, Mending, Ender Mending
 ### Special Notes:
 With Player Level 200, the Player can gain 200 Reaped Stacks.
 If the Player then proceeds to have a lower Level(say by Enchanting) the Reaped Stacks won't decrease, but can't increase unless the Level is high enough.
+Higher beings: Enderman, Ender Dragon, Wither, Shulker, Ravager, Evoker, Elder Guardian
