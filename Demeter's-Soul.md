@@ -4,7 +4,7 @@ The list will be iterated 1 entry per second.
 Every Crop that is marked, will be harvested automatically and stored into your Ender Chest.
 Every Harvest will produce 1 Product.
 
-P.S. having 4 marked crops, means every crop will be marked every 4 seconds. 15 marked crops, 15 seconds.
+P.S. having 4 marked crops, means every crop will be hravested every 4 seconds. 15 marked crops, 15 seconds.
 
 ***
 
