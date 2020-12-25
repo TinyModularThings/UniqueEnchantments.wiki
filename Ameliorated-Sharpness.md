@@ -1,4 +1,4 @@
-### This Enchantment existed in 1.12.2 & 1.14.4 . Starting 1.16.4 it got replaced by x
+### This Enchantment existed in 1.12.2 & 1.14.4 . Starting 1.16.4 it got replaced by [[Endest Reap]]
 
 ## Effect:
 An improved Version of the Vanilla "Sharpness" Enchantment. 
