@@ -16,7 +16,7 @@ Quantity & Quality scale with Level.
 ### Formula: 
 
 ```
-[Potions] "Potion; StartPotionLvL; PotionLvLPerEnchantLvL; BaseDuration" [Read from config]
+[Potions] "Potion; PotionStartOnEnchantmentLvL; PotionLvLPerEnchantLvL; BaseDuration, PotionLevelOnStart" [Read from config]
 [Duration] BaseDuration * Level
 ```
 
