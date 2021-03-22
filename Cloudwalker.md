@@ -1,5 +1,6 @@
 ## Effect:
-The Player is able to sneak mid-air and will no longer fall.
+Shifting will change between Modes. When active you can no longer fall.
+This consumes Durability per second.
 
 ***
 
@@ -16,6 +17,7 @@ The Player is able to sneak mid-air and will no longer fall.
 
 ```
 [Duration] BaseDuration + BonusDurationPerLvL * Level
+[DurabilityLoss] 1 Per (Level) seconds
 ```
 
 |                        |             |
