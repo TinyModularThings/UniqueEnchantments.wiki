@@ -21,8 +21,8 @@ Standing near Flowers or Leaves will restore Health over time, as long as the Pl
 
 |                        |             |
 | ---                    | :-:         |
-| BaseHealing            | 0.2         |
-| BonusHealingPerLvL     | 0.4         |
+| BaseHealing            | 0.6         |
+| BonusHealingPerLvL     | 0.2         |
 | BaseDuration           | 100         |
 
 ***
