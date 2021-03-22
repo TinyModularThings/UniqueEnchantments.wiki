@@ -1,3 +1,5 @@
+###### Due to some issues this Enchantment is delayed for 2.0
+
 ## Effect:
 Deals bonus magic damage against higher beings. Gains a stack for every slain higher being.
 Reaping Cap is equal to Player Level.
