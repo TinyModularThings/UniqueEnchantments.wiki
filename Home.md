@@ -7,4 +7,6 @@ All Values and Infos on this wiki are updated for the latest mod version (or the
 For Enchantments in our 'Utils Module' go [here](https://github.com/TinyModularThings/UniqueEnchantments/wiki/Utils-Module-%5C-Addon).
 
 We split our Enchantments in 4 categories:
-### [[Weapon]], [[Tool]],  [[Armor]],  [[Curses]]
+### [[Weapon]], [[Tool]],  [[Armor]],  [[Curses]]  
+  
+### [[Utils Module \ Addon]]
