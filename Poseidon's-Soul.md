@@ -42,3 +42,7 @@ Will generate with every throw.
 The List of Blocks that can be replicated can be configured.  
 However adding a single entry will only accept the configured Entries and no longer include Defaults.  
 You'd have to add them to your List as well.
+
+Known Bug:
+If you (somehow) get Experience LEVELS, instead of Experience POINTS, you will experience all of your Levels being consumed.
+This is not an Issue on our side.
