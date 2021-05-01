@@ -8,7 +8,7 @@ An improved Version of the Vanilla "Smite" Enchantment, with increase Damage and
 | Max. Level: | 5           |
 | Treasure:   | Yes         |
 | Rarity:     | Rare        |
-| Equipable:  | Weapon, Axe |
+| Equipable:  | Weapon, Axe, Hoe |
 
 ***
 
