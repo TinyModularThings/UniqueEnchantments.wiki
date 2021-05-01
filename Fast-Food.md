@@ -15,8 +15,8 @@ Living Animals/Passives wont drop anything but therefore replenish Hunger.
 ### Formula: 
 
 ```
-[Replenishment] BaseNourishment + Level * BonusNourishment
-[Saturation] Level * Bonus SaturationPerLvL
+[Replenishment] BaseNourishment + Level * BonusNourishment * Random(Looting + 1)
+[Saturation] Level * Bonus SaturationPerLvL * Random(Looting + 1)
 ```
 
 |                        |             |
@@ -28,9 +28,9 @@ Living Animals/Passives wont drop anything but therefore replenish Hunger.
 ***
 
 ### Incompatible:
-Looting, Sage's Blessing
+Sage's Blessing
 
 *** 
 
 ### Special Notes:
-N/A
+This Enchantment can now profit from Looting.
