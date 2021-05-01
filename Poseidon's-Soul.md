@@ -17,6 +17,11 @@ Throwing a Trident against an Aquatic Resource replicates it, in exchange for ex
 ```
 [Amount] Level
 [ExpConsume] Log10(BaseConsumption^Level)
+Blocks = [
+Coral Blocks,
+Sea Pickle,
+Lily Pad
+]
 ```
 
 |                        |             |
