@@ -34,4 +34,5 @@ N/A
 The Loot is affected by Fortune.  
 Will generate with every throw.  
 The List of Blocks that can be replicated can be configured.  
-However adding a single entry will only accept the configured Entries and no Longer accept Defaults.
+However adding a single entry will only accept the configured Entries and no Longer accept Defaults.  
+Defaults are: Coral Blocks, Sea Pickle & Lily Pad.
