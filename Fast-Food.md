@@ -33,4 +33,5 @@ Sage's Blessing
 *** 
 
 ### Special Notes:
-This Enchantment can now profit from Looting.
+This Enchantment can profit from Looting.
+'Random()' will roll randomly between 0 and the Value inside.
