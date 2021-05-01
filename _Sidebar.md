@@ -43,3 +43,13 @@
 ### [[Curses]]
 [[Death's Odium]]  
 [[Pestilence's Odium]]
+
+## [[Utils Module | Addon]]
+
+[[Climber]]  
+[[Famine's Odium]]  
+[[Phanes Regret]]  
+[[Poseidon's Soul]]  
+[[Rocket Man]]  
+[[Sleipnir's Grace]]  
+[[Thick Pick]]  
