@@ -44,7 +44,7 @@
 [[Death's Odium]]  
 [[Pestilence's Odium]]
 
-## [[Utils Module | Addon]]
+## [[Utils Module \ Addon]]
 
 [[Climber]]  
 [[Famine's Odium]]  
