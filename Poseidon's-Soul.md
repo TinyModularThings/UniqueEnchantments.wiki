@@ -37,6 +37,7 @@ N/A
 
 ### Special Notes:
 The Loot is affected by Fortune.  
+'Random()' will roll randomly between 0 and the Value inside.
 Will generate with every throw.  
 The List of Blocks that can be replicated can be configured.  
 However adding a single entry will only accept the configured Entries and no longer include Defaults.  
