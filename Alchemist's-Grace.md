@@ -17,22 +17,23 @@ Can also be triggered by mining.
 ### Formula: 
 
 ```
-[Duration] BaseDuration * Level
-[Potions] 
-minecraft:regeneration;1;0;0.25;0.5
-minecraft:speed;1;0;1.0;3
-minecraft:haste;2;0;1.0;2
-minecraft:speed;2;1;0.5;3.5
-minecraft:resistance;3;0;1.0;1
-minecraft:haste;3;1;0.5;3
-minecraft:strength;4;0;1.0;1
-minecraft:resistance;4;1;0.25;1.25
-minecraft:strength;5;1;0.2;1.5
+[Duration] BaseDuration * Log(HitScalar + 0.5) * Level
+[Potions] Potion;StartEnchantmentLvL;StartPotionLvL;PotionLvLPerEnchantLvL;BaseDuration;Fighting;Mining
+minecraft:regeneration;1;0;0.25;0.5;true;false  
+minecraft:speed;1;0;1.0;3;true;true  
+minecraft:haste;2;0;1.0;2;true;true  
+minecraft:speed;2;1;0.5;3.5;true;true  
+minecraft:resistance;3;0;1.0;1;true;false  
+minecraft:haste;3;1;0.5;3;true;true  
+minecraft:strength;4;0;1.0;1;true;false  
+minecraft:resistance;4;1;0.25;1.25;true;false  
+minecraft:fire_resistance;4;0;1.0;1.5;false;true  
+minecraft:strength;5;1;0.2;1.5;true;false  
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| N/A                    | N/A         |
+| HitScalar(for non-Blocks)| 1.5         |
 
 ***
 
@@ -43,4 +44,5 @@ Warrior's Grace
 
 ### Special Notes:
 All Effects are read from config, for full customization for Pack Devs.
-Default Potions are: Regeneration, Speed, Haste, Resistance, Strength.
+Mining will trigger with every mined Block.
+The Duration for Potions is in Seconds.
