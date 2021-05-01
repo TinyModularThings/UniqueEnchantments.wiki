@@ -30,5 +30,6 @@ Silk Touch, Midas Blessing, Fast Food
 *** 
 
 ### Special Notes:
-EXP increase and exhaustion increase by the same Value.
-Value is percentual.
+EXP increase and exhaustion increase by the same Value.  
+Value is percentual.  
+'Random()' will roll randomly between 0 and the Value inside.
