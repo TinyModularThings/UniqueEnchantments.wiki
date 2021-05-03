@@ -15,7 +15,7 @@ Increases XP per Level, but also increases exhaustion.
 ### Formula: 
 
 ```
-[Increase] BonusEXPPerLvL * Level * Random(Fortune/Looting + 1)
+[Increase] BonusEXPPerLvL * Level * (Random(Fortune/Looting + 1) + 1)
 ```
 
 |                        |             |
