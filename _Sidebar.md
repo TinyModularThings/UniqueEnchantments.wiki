@@ -7,6 +7,7 @@
 [[Bone Crusher]]  
 [[Climate Tranquility]]  
 [[Ender Marksmen]]  
+[[Endest Reap]]  
 [[Fast Food]]  
 [[Focused Impact]]  
 [[Perpetual Strike]]  
