@@ -1,5 +1,5 @@
 ## Effect:
-Deals bonus magic damage against higher beings. Gains a stack for every slain higher being.
+Deals bonus magic damage. Gains a stack for every slain higher being.
 Reaping Cap is equal to Player Level.
 
 ***
