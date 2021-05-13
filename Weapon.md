@@ -14,6 +14,7 @@ A List of Enchantments of Weapon Category:
 [[Bone Crusher]]  
 [[Climate Tranquility]]  
 [[Ender Marksmen]]  
+[[Endest Reap]]  
 [[Fast Food]]  
 [[Focused Impact]]  
 [[Perpetual Strike]]  
