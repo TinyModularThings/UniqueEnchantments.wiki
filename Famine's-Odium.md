@@ -1,6 +1,6 @@
 ## Effect:
 Will make the player randomly eat Food from the Inventory, regardless of your Hunger or Saturation.  
-Food eaten this Way will have diminished Returns.
+Food eaten this Way will have diminished Returns.  
 If no Food is found in your Inventory, the Player will take damage.
 
 ***
