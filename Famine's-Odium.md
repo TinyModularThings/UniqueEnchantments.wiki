@@ -1,5 +1,5 @@
 ## Effect:
-Will eat randomly Food from your Inventory, regardless of your Hunger or Saturation.  
+Will make the player randomly eat Food from your Inventory, regardless of your Hunger or Saturation.  
 Won't restore full Hunger Value.  
 If no Food is found in your Inventory, the Player will take damage.
 
