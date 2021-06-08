@@ -49,8 +49,15 @@
 
 [[Climber]]  
 [[Famine's Odium]]  
+[[Mounting Aegis]]  
 [[Phanes Regret]]  
 [[Poseidon's Soul]]  
 [[Rocket Man]]  
 [[Sleipnir's Grace]]  
 [[Thick Pick]]  
+
+## [[Battle Module \ Addon]]  
+
+[[Ares Fragment]]  
+[[Celestial Blessing]]  
+[[Lunatic Despair]]  
