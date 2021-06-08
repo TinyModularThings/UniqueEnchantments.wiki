@@ -10,3 +10,4 @@ We split our Enchantments in 4 categories:
 ### [[Weapon]], [[Tool]],  [[Armor]],  [[Curses]]  
   
 ### [[Utils Module \ Addon]]
+### [[Battle Module \ Addon]]
