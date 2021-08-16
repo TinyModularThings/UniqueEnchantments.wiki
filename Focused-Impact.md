@@ -9,18 +9,19 @@ The lower the Attack Speed of your Weapon, the higher the Damage it deals.
 | Treasure:   | No          |
 | Rarity:     | Rare        |
 | Equipable:  | Weapon, Axe |
+| Tradeable:  | True        |
 
 ***
 
 ### Formula: 
 
 ```
-[Damage] log10(Level * AttackSpeedComparison / AttackSpeed^2)
+[Damage] *= 1 + Log10((AttackSpeedComparison/AttackSpeed)^2 * Log(6+Level))
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| AttackSpeedComparison  | 1.05        |
+| AttackSpeedComparison  | 1.2        |
 
 ***
 
@@ -30,6 +31,4 @@ Swift Blade
 *** 
 
 ### Special Notes:
-This is BONUS Damage
-
-AttackSpeedComparison should not be set lower than 0.639
+Percentual Damage increase
