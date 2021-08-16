@@ -6,7 +6,7 @@ Gain Knockback Resistance, in exchange for Speed.
 |             |             |
 | ---         | :-:         |
 | Max. Level: | 4           |
-| Treasure:   | Yes         |
+| Treasure:   | No          |
 | Rarity:     | Common      |
 | Equipable:  | Chestplate  |
 | Tradeable:  | True        |
