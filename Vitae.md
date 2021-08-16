@@ -7,15 +7,16 @@ Grants you more Health.
 | ---         | :-:              |
 | Max. Level: | 5                |
 | Treasure:   | No               |
-| Rarity:     | Uncommon         |
+| Rarity:     | Rare             |
 | Equipable:  | Armor            |
+| Tradeable:  | False            |
 
 ***
 
 ### Formula: 
 
 ```
-[Health] HealthPerLvL * Level
+[Health] += HealthPerLvL * Level
 ```
 
 |                        |             |
