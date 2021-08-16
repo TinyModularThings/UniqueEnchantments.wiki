@@ -46,8 +46,10 @@
 
 ## [[Utils Module \ Addon]]
 
+[[Ambrosia]]  
 [[Climber]]  
 [[Demeter's Soul]]  
+[[Essence of Slime]]  
 [[Famine's Odium]]  
 [[Mounting Aegis]]  
 [[Phanes Regret]]  
