@@ -9,6 +9,7 @@ Consume Gems to increase Mining Speed for Blocks with high Hardness
 | Treasure:   | No               |
 | Rarity:     | Rare             |
 | Equipable:  | Pickaxe          |
+| Tradeable:  | True             |
 
 ***
 
@@ -26,8 +27,8 @@ Quartz = 1
 
 |                        |             |
 | ---                    | :-:         |
-| BaseMiningSpeedBonus   | 225%        |
-| AdditionalMiningSpeedBonus| 125%     |
+| BaseMiningSpeedBonus   | 2.25        |
+| AdditionalMiningSpeedBonus| 1.25     |
 
 ***
 
