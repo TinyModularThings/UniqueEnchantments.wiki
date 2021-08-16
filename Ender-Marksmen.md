@@ -5,17 +5,19 @@ If an arrow Hits a target, the bow will replenish a certain amount of durability
 
 |             |                  |
 | ---         | :-:              |
-| Max. Level: | 1                |
+| Max. Level: | 5                |
 | Treasure:   | Yes              |
 | Rarity:     | Very_rare        |
 | Equipable:  | Bow              |
+| Tradeable:  | False            |
+
 
 ***
 
 ### Formula: 
 
 ```
-[Replenishment] DurabilityPerHit * Level
+[Replenishment] += floor(DurabilityPerHit * log(2.8+Level))
 ```
 
 |                        |             |
