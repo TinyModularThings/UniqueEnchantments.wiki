@@ -17,7 +17,7 @@ Gain Knockback Resistance, in exchange for Speed.
 
 ```
 [Resistance] += KnockbackResistancePerLvL * Level
-[MovementSpeed] *= ((1-MovementSpeedLossPerLvL)^Level -1)
+[MovementSpeed] *= (1-MovementSpeedLossPerLvL)^Level
 ```
 
 |                           |             |
