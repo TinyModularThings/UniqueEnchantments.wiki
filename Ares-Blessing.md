@@ -6,7 +6,7 @@ However Magic & Fall Damage bypass it.
 
 |             |                  |
 | ---         | :-:              |
-| Max. Level: | 1                |
+| Max. Level: | 3                |
 | Treasure:   | Yes              |
 | Rarity:     | Very_rare        |
 | Equipable:  | Chestplate       |
@@ -16,7 +16,7 @@ However Magic & Fall Damage bypass it.
 ### Formula: 
 
 ```
-[Durability] DamageReceived * DurabilityDamage / Level 
+[Durability] -= DamageReceived * DurabilityDamage / Log(Level+1) 
 ```
 
 |                        |             |
