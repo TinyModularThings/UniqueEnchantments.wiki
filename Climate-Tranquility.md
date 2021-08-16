@@ -21,7 +21,7 @@ Cold: Burns Target and deals more damage.
 [AttackSpeed] *= 1 + BaseAttackSpeedBonus + Level * AttackSpeedBonusPerLvL
 [SlowDuration] = Level * SlowDurationPerLvL {Ticks}
 [SlownessLevel] = Level
-[AttackDamage] *= 1 + BaseAttackDamageBonus + Level * AttackDamageBonusPerLvL
+[Damage] *= 1 + BaseDamageBonus + Level * DamageBonusPerLvL
 [BurnDuration] = Level * BurnDurationPerLvL {Ticks}
 ```
 
