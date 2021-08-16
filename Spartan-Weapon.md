@@ -9,18 +9,19 @@ Deal % bonus magic damage when wielding a shield.
 | Treasure:   | Yes              |
 | Rarity:     | Uncommon         |
 | Equipable:  | Weapon, Axe      |
+| Tradeable:  | False            |
 
 ***
 
 ### Formula: 
 
 ```
-[Damage] DamageDealt * Level * PercentualDamage
+[Damage] *= 1 + PercentualDamage * log((AttackDamage^2 / AttackSpeed) * Level) 
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| PercentualDamage       | 0.075         |
+| PercentualDamage       | 0.05        |
 
 ***
 
