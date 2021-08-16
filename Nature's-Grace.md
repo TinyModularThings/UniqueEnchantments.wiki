@@ -1,5 +1,5 @@
 ## Effect:
-Standing near Flowers or Leaves will restore Health over time, as long as the Player didnt receive Damage recently.
+Standing near Flowers or Leaves will restore Health over time, as long as the Player didn't receive Damage recently.
 
 ***
 
@@ -15,15 +15,15 @@ Standing near Flowers or Leaves will restore Health over time, as long as the Pl
 ### Formula: 
 
 ```
-[Healing] BaseHealing + [BonusHealingPerLvL * Level)
-[Frequency] Sqrt(BaseDuration / Level)
+[Healing] BaseHealing + (BonusHealingPerLvL * Level)
+[Frequency] BaseDuration / Log(Level + 1.1) {Ticks}
 ```
 
 |                        |             |
 | ---                    | :-:         |
 | BaseHealing            | 0.6         |
 | BonusHealingPerLvL     | 0.2         |
-| BaseDuration           | 100         |
+| BaseDuration           | 240         |
 
 ***
 
@@ -33,4 +33,4 @@ Ares Blessing
 *** 
 
 ### Special Notes:  
-Frequency is in seconds.
+N/A
