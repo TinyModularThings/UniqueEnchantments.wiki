@@ -11,28 +11,30 @@ Mining a Block will consume "Lava Power", mining an Ore will consume even more. 
 | Treasure:   | Yes              |
 | Rarity:     | Rare             |
 | Equipable:  | Tool             |
+| Tradeable:  | True             |
 
 ***
 
 ### Formula: 
 
 ```
-[Consume] ceil(BlockMinedFactor * GaugeConsumption / Level)
+[Consume] = (BlockMinedFactor * GaugeConsumption * [BountyOnOre]) / Level
+[BountyOnOre] *= ((MidasBlessingLevel | FortuneLevel) ^2)/Level + 1
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| GaugeConsumption       | 10          |
-| BlockMinedFactor       | Block = 1 Ore = 5           |
+| GaugeConsumption       | 8           |
+| BlockMinedFactor       | Block = 1 Ore = 4           |
 
 ***
 
 ### Incompatible:
-Fortune, Silk Touch, Midas Blessing
+Fortune, Silk Touch
 
 *** 
 
 ### Special Notes:
 Lava Bucket = 250 Lava Power
-
 Magma Cream = 20 Lava Power
+[BountyOnOre] will default to 1 unless you're have Fortune or Midas Blessing
