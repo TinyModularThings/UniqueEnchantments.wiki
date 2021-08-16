@@ -16,14 +16,14 @@ This consumes Durability per second.
 ### Formula: 
 
 ```
-[Duration] BaseDuration + BonusDurationPerLvL * Level
+[Duration] BaseDuration + BonusDurationPerLvL * Level {Ticks}
 [DurabilityLoss] 1 Per (Level) seconds
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| BaseDuration           | 0.4         |
-| BonusDurationPerLvL    | 1.4         |
+| BaseDuration           | 8           |
+| BonusDurationPerLvL    | 28          |
 
 ***
 
