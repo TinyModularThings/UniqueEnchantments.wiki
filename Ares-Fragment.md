@@ -9,6 +9,7 @@ Every Hit can either increase or decrease your Damage dealt. Chance increases wi
 | Treasure:   | Yes              |
 | Rarity:     | Rare             |
 | Equipable:  | Weapon, Bow, Axe, Hoe|
+| Tradeable:  | False            |
 
 ***
 
