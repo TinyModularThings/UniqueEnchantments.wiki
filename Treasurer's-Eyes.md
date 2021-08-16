@@ -6,9 +6,10 @@ With this Enchantment you'll see Special Effects on Entities(Mobs or Players) if
 |             |                  |
 | ---         | :-:              |
 | Max. Level: | 3                |
-| Treasure:   | No               |
+| Treasure:   | Yes              |
 | Rarity:     | Rare             |
 | Equipable:  | Helmet           |
+| Tradeable:  | True             |
 
 ***
 
@@ -21,7 +22,7 @@ With this Enchantment you'll see Special Effects on Entities(Mobs or Players) if
 |                        |             |
 | ---                    | :-:         |
 | BaseRange              | 5           |
-| BonusRangePerLvL       | 9           |
+| BonusRangePerLvL       | 5.5         |
 
 ***
 
@@ -34,9 +35,10 @@ Ender Eyes
 Effects are:
 |     |     |
 | --- | --- |
+| Alchemist's Grace | RGB Light |
 | Ares Blessing | Hearts |
-| Phoenix's Blessing | Fire |
+| Ares Fragment | Angry Villager |
 | Berserker | Red Light |
 | Perpetual Strike | Blue Light |
+| Phoenix's Blessing | Fire |
 | Spartan Weapon | Green Light |
-| Alchemist's Grace | RGB Light |
