@@ -10,6 +10,7 @@ Treasuremaps will teleport you more precise to the Location. Item will be consum
 | Treasure:   | Yes              |
 | Rarity:     | Very_rare        |
 | Equipable:  | Maps             |
+| Tradeable:  | True             |
 
 ***
 
