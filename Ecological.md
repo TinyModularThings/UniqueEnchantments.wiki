@@ -9,19 +9,20 @@ Standing near Wood(Logs) & Leaves, will recover slowly the durability of your to
 | Treasure:   | Yes              |
 | Rarity:     | Rare             |
 | Equipable:  | Durability-based |
+| Tradeable:  | True             |
 
 ***
 
 ### Formula: 
 
 ```
-[Frequency] BaseDuration / Sqrt(Level /BaseDurationReduction)
+[Frequency] = BaseDuration * Log10(10+(PlayerLevel*Level)/ScalingReduction)^-1 {Ticks}
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| BaseDuration           | 11          |
-| BaseDurationReduction  | 1.85        |
+| BaseDuration           | 600         |
+| ScalingReduction       | 16          |
 
 ***
 
