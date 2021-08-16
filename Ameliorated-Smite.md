@@ -15,7 +15,7 @@ An improved Version of the Vanilla "Smite" Enchantment, with increase Damage and
 ### Formula: 
 
 ```
-[Damage] Level * BonusDamagePerLevel
+[Damage] += Level * BonusDamagePerLevel
 ```
 
 |                        |             |
@@ -25,7 +25,7 @@ An improved Version of the Vanilla "Smite" Enchantment, with increase Damage and
 ***
 
 ### Incompatible:
-Sharpness, Bane of Arthropod, Ameliorated Bane of Arthropod
+Bane of Arthropod, Sharpness, Smite, Ameliorated Bane of Arthropod, Ameliorated Sharpness
 
 *** 
 
