@@ -9,19 +9,20 @@ At Night, increases Attack Speed/Draw Speed
 | Treasure:   | No               |
 | Rarity:     | Uncommon         |
 | Equipable:  | Weapon, Axe, Bow, Hoe|
+| Tradeable:  | False            |
 
 ***
 
 ### Formula: 
 
 ```
-[AttackSpeedBoost] BaseAttackSpeedBonus + (AttackSpeedBonusPerLvL * Level)
+[AttackSpeed] *= 1+ BaseAttackSpeedBonus + (AttackSpeedBonusPerLvL * Level)
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| BaseAttackSpeedBonus   | 2%          |
-| AttackSpeedBonusPerLvL | 6%          |
+| BaseAttackSpeedBonus   | 0.08        |
+| AttackSpeedBonusPerLvL | 0.04        |
 
 ***
 
