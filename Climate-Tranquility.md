@@ -11,25 +11,28 @@ Cold: Burns Target and deals more damage.
 | Treasure:   | Yes              |
 | Rarity:     | Rare             |
 | Equipable:  | Weapon, Axe, Bow |
+| Tradeable:  | True             |
 
 ***
 
 ### Formula: 
 
 ```
-[AttackSpeed] 1 + Level * AttackSpeedBonusPerLvL
-[SlowDuration] Level * SlowDurationPerLvL
-[SlownessLevel] Level
-[AttackDamage] 1 + Level * BonusAttackDamagePerLvL
-[BurnDuration] Level * BurnDurationPerLvL
+[AttackSpeed] *= 1 + BaseAttackSpeedBonus + Level * AttackSpeedBonusPerLvL
+[SlowDuration] = Level * SlowDurationPerLvL {Ticks}
+[SlownessLevel] = Level
+[AttackDamage] *= 1 + BaseAttackDamageBonus + Level * AttackDamageBonusPerLvL
+[BurnDuration] = Level * BurnDurationPerLvL {Ticks}
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| AttackSpeedBonusPerLvL | 0.1         |
-| SlowDurationPerLvL     | 1.5sec      |
-| BonusAttackDamagePerLvL| 0.1         |
-| BurnDurationPerLvL     | 1sec        |
+| BaseAttackSpeedBonus   | 0.1         |
+| AttackSpeedBonusPerLvL | 0.03        |
+| SlowDurationPerLvL     | 30          |
+| BaseDamageBonus        | 0.1         |          
+| BonusDamagePerLvL      | 0.03        |
+| BurnDurationPerLvL     | 20          |
 
 ***
 
