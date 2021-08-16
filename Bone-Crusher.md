@@ -5,23 +5,24 @@ Deals Bonus Damage against Skeletons and increases Looting(against Skeletons), i
 
 |             |                  |
 | ---         | :-:              |
-| Max. Level: | 2                |
+| Max. Level: | 4                |
 | Treasure:   | Yes              |
 | Rarity:     | Very_rare        |
 | Equipable:  | Weapon, Axe      |
+| Tradeable:  | True             |
 
 ***
 
 ### Formula: 
 
 ```
-[Damage] 1 + BonusDamagePerLvL * Level
-[Looting] 1 + Level
+[Damage] *= 1 + Log10(1+BonusDamagePerLvL * Level)
+[Looting] += Level + 1
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| BonusDamagePerLvL      | 20%         |
+| BonusDamagePerLvL      | 0.15         |
 
 ***
 
