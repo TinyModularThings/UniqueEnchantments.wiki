@@ -10,6 +10,7 @@ However Magic & Fall Damage bypass it.
 | Treasure:   | Yes              |
 | Rarity:     | Very_rare        |
 | Equipable:  | Chestplate       |
+| Tradeable:  | False            |
 
 ***
 
