@@ -9,6 +9,7 @@ Mining Falling Blocks or Logs, will break the top block first.
 | Treasure:   | No               |
 | Rarity:     | Rare             |
 | Equipable:  | Tool             |
+| Tradeable:  | True             |
 
 ***
 
