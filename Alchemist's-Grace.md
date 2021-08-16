@@ -34,7 +34,7 @@ minecraft:strength;5;1;0.2;30;true;false
 
 |                        |             |
 | ---                    | :-:         |
-| HitScalar(for non-Blocks)| 1.5         |
+| HitScalar(for non-Blocks)| 1.5 or Block Hardness         |
 
 ***
 
@@ -46,4 +46,3 @@ Warrior's Grace
 ### Special Notes:
 All Effects are read from config, for full customization for Pack Devs.
 Mining will trigger with every mined Block.
-The Duration for Potions is in Seconds.
