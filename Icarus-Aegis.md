@@ -10,6 +10,7 @@ Fall Damage by gliding can be negated by consuming Feathers.
 | Treasure:   | Yes              |
 | Rarity:     | Very_rare        |
 | Equipable:  | Elytra           |
+| Tradeable:  | False            |
 
 ***
 
