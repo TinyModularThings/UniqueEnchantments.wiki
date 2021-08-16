@@ -11,6 +11,7 @@ Can also be triggered by mining.
 | Treasure:   | Yes              |
 | Rarity:     | Rare             |
 | Equipable:  | Weapon, Bow, Axe, Hoe, Tool |
+| Tradeable:  | False            |
 
 ***
 
