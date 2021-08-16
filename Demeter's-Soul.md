@@ -4,7 +4,7 @@ The list will be iterated 1 entry per second.
 Every Crop that is marked, will be harvested automatically and stored into your Ender Chest.
 Every Harvest will produce 1 Product.
 
-P.S. having 4 marked crops, means every crop will be hravested every 4 seconds. 15 marked crops, 15 seconds.
+P.S. having 4 marked crops, means every crop will be harvested every 4 seconds. 15 marked crops, 15 seconds.
 
 ***
 
@@ -14,16 +14,21 @@ P.S. having 4 marked crops, means every crop will be hravested every 4 seconds. 
 | Treasure:   | Yes              |
 | Rarity:     | Very_rare        |
 | Equipable:  | Hoe              |
+| Tradeable:  | False            |
 
 ***
 
 ### Formula: 
 
-N/A
+[Frequency] BaseDuration / Log10(10+Level*LevelScaling) {Ticks}
+[HarvestCap] BaseCap + CapPerLevel * Level
 
 |                        |             |
 | ---                    | :-:         |
-| N/A                    | N/A         |
+| BaseDuration           | 20          |
+| LevelScaling           | 0.9         |
+| BaseCap                | 25          |
+| CapPerLevel            | 10          |
 
 ***
 
