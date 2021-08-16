@@ -32,7 +32,7 @@ Lily Pad
 ***
 
 ### Incompatible:
-Poseidon's Blessing
+N/A
 
 *** 
 
