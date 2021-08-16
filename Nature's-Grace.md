@@ -9,6 +9,7 @@ Standing near Flowers or Leaves will restore Health over time, as long as the Pl
 | Treasure:   | Yes              |
 | Rarity:     | Rare             |
 | Equipable:  | Chestplate       |
+| Tradeable:  | False            |
 
 ***
 
