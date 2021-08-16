@@ -15,7 +15,7 @@ An improved Version of the Vanilla "Sharpness" Enchantment.
 ### Formula: 
 
 ```
-[Damage] Level * BonusBaseDamagePerLvL
+[AttackDamage] += Level * BonusBaseDamagePerLvL
 ```
 
 |                        |             |
@@ -25,7 +25,7 @@ An improved Version of the Vanilla "Sharpness" Enchantment.
 ***
 
 ### Incompatible:
-Sharpness, Bane of Arthropod, Smite, Ameliorated Bane of Arthropod, Ameliorated Smite
+Bane of Arthropod, Sharpness, Smite, Ameliorated Bane of Arthropod, Ameliorated Smite
 
 *** 
 
