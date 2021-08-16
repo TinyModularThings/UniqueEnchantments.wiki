@@ -17,19 +17,19 @@ Mining an oreGem, will consume Gold, but increase the drops.
 ### Formula: 
 
 ```
-[Consume] BaseGaugeConsumption + ceil(GaugeConsumptionByLvL / Level) 
+[Consume] (GaugeConsumption + Level * ConsumptionScaling)^2 / Level
 [Drops] 1x + Level
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| BaseGaugeConsumption   | 2           |
-| GaugeConsumptionByLvL  | 6           |
+| GaugeConsumption       | 1           |
+| ConsumptionScaling     | 1.0         |
 
 ***
 
 ### Incompatible:
-Fortune, Silk Touch, Ifrit's Grace
+Fortune, Silk Touch
 
 *** 
 
