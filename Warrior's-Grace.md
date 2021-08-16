@@ -9,13 +9,14 @@ Killing an Entity will replenish Durability. Scaling with the Max HP of the Enti
 | Treasure:   | Yes              |
 | Rarity:     | Rare             |
 | Equipable:  | Weapon, Axe      |
+| Tradeable:  | False            |
 
 ***
 
 ### Formula: 
 
 ```
-[Replenishment] ceil(Sqrt(EnemyHP * Level) * PercentualDurabilityGain)
+[Replenishment] += ceil(Sqrt(EnemyHP * Level) * PercentualDurabilityGain)
 ```
 
 |                         |             |
