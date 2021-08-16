@@ -1,29 +1,33 @@
 ## Effect:
-The Movement Speed of the ridden entity is steadily increasing.
+The Movement Speed of the ridden entity is steadily increasing, even further on Paths
 
 ***
 
 |             |                  |
 | ---         | :-:              |
-| Max. Level: | 3                |
+| Max. Level: | 10               |
 | Treasure:   | Yes              |
-| Rarity:     | Uncommon         |
-| Equipable:  | Weapon, Axe, Bow |
+| Rarity:     | Rare             |
+| Equipable:  | Horse Armor      |
+| Tradeable:  | True             |
 
 ***
 
 ### Formula: 
 
 ```
-[MovementSpeed] log10(1 + (TravelingDuration / MomentumLimiter) * Level)
-[TravelingDurationCap] DurationCap + (MovementGaugePerLevel * Level)
+[MovementSpeed] *= log10(10 + (TravelingStack/StackConsumer) * Level)
+[BonusMovementSpeedOnPath] *= log10(10 + (TravelingStack/StackConsumer) * PathSpeedFactor)
+[TravelingStackCap] = TravelingStackCap+Level
+[TravelingStackPerTick] = Level * BuildUpScaling
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| MomentumLimiter        | 16          |
-| DurationCap            | 1.0         |
-| MomentumGaugePerLvL    | 2.0         |
+| StackConsumer          | 100         |
+| TravelingStackCap      | 100.0       |
+| BuildUpScaling         | 1.0         |
+| PathSpeedFactor        | 5.0         |
 
 ***
 
