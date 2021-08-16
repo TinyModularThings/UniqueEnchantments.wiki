@@ -15,12 +15,15 @@ With every consecutive Hit on the same target will increase your Damage.
 ### Formula: 
 
 ```
-[Damage] PercentualBonusDamage * Level * HitCounter
+[FlatDamage] += ((1+((DamageBonusPerHit*HitCounter)/log(2.8+AttackSpeed))^1.4)-1)*Level*FlatDamageLevelScaling  
+[PercentDamage] *= Log10(10 + ([FlatDamage]/log10(1+AttackDamage)) * PercentualDamageMultiplier)  
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| PercentualBonusDamage  | 0.025       |
+| DamageBonusPerHit      | 0.1         |
+| FlatDamageLevelScaling | 1.0         |
+| PercentualDamageMultiplier | 1.83    |
 
 ***
 
@@ -30,4 +33,4 @@ Spartan Weapon
 *** 
 
 ### Special Notes:
-N/A
+[PercentualDamage] increases ALL damage dealt percentually
