@@ -15,19 +15,20 @@ An improved Version of the Vanilla "Bane of Arthropod" Enchantment, with increas
 ### Formula: 
 
 ```
-[Damage] Level * BonusDamagePerLevel
-[Slow] 2.0 + SlowDurationPerLevel * Level
+[Damage] += Level * BonusDamagePerLevel
+[Slow] BaseDuration + DurationPerLevel * Level {Ticks}
 ```
 
 |                        |             |
 | ---                    | :-:         |
 | BonusDamagePerLevel    | 3.0         |
-| SlowDurationPerLevel   | 0.75        |
+| BaseDuration           | 40          |
+| SlowDurationPerLevel   | 15          |
 
 ***
 
 ### Incompatible:
-Sharpness, Smite, Ameliorated Smite
+Bane of Arthropod, Sharpness, Smite, Ameliorated Sharpness, Ameliorated Smite
 
 ***
 
