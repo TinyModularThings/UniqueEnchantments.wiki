@@ -5,24 +5,27 @@ Receive a Damage Boost, also hurt yourself.
 
 |             |                  |
 | ---         | :-:              |
-| Max. Level: | 1                |
+| Max. Level: | 2                |
 | Treasure:   | Curse            |
 | Rarity:     | Uncommon         |
 | Equipable:  | Weapon, Axe, Tool, Bow, Hoe, Armor|
+| Tradeable:  | False            |
 
 ***
 
 ### Formula: 
 
 ```
-[DamageBoost] BonusPercentDamageDealt{Magic Damage} * ItemWithEnchantment
-[SelfDamage] (PercentDamageDealtReceived{Weapon Damage} * ItemWithEnchantment) + (0.25{Magic Damage} * ItemWithEnchantment)
+[DamageBoost] *= 1 + BonusPercentDamageDealt{Magic Damage}  * Log(2.8+TotalEnchantmentLevel)
+[SelfDamage] -= PercentDamageDealtReceived{Weapon Damage} * Log(2.8+TotalEnchantmentLevel)
+[SelfDamageMagic] = MagicDamageReceived{Magic Damage} * Log(2.8+TotalEnchantmentLevel)
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| BonusPercentDamageDealt| 20%         |
-| PercentDamageDealtReceived| 0.25%        |
+| BonusPercentDamageDealt| 0.20        |
+| PercentDamageDealtReceived| 25%      |
+| MagicDamageReceived    | 0.25        |
 
 ***
 
