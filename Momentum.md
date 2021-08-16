@@ -1,5 +1,5 @@
 ## Effect:
-The longer you mine, the faster you get.
+Continued mining will further increase your Mining Speed per Block mined. Accelerates faster with higher Levels. 
 
 ***
 
@@ -9,21 +9,22 @@ The longer you mine, the faster you get.
 | Treasure:   | Yes              |
 | Rarity:     | Rare             |
 | Equipable:  | Tool             |
+| Tradeable:  | True             |
 
 ***
 
 ### Formula: 
 
 ```
-[MiningSpeed] 1 + Level * (BlocksMined / MiningSpeedComparison) / MiningSpeed
-[BlocksMinedCap] BaseBlocksMinedCap + Level * BlocksMinedCapPerLvL
+[MiningSpeed] *= Log10(10+((BlocksMined * MiningSpeedMultiplier) / Level)) 
+[BlocksMinedCap] = BaseBlocksMinedCap*Level^2
+[BlocksMinedStack] = Level
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| MiningSpeedComparison  | 2.5         |
-| BaseBlocksMinedCap     | 2           |
-| BlocksMinedCapPerLvL   | 1           |
+| MiningSpeedMultiplier  | 0.575       |
+| BaseBlocksMinedCap     | 3           |
 
 ***
 
@@ -33,4 +34,4 @@ N/A
 *** 
 
 ### Special Notes:
-N/A
+BlocksMined and BlocksMinedCap cant got beyond 65535
