@@ -9,6 +9,7 @@ Player moves faster, but also consumes faster Hunger. Also increases Climbing Sp
 | Treasure:   | No               |
 | Rarity:     | Uncommon         |
 | Equipable:  | Legs             |
+| Tradeable:  | False            |
 
 ***
 
