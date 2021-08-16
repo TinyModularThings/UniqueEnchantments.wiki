@@ -8,6 +8,7 @@ Shielding, while riding an Entity, will also shield the Entity.
 | Treasure:   | Yes              |
 | Rarity:     | Rare             |
 | Equipable:  | Shield           |
+| Tradeable:  | True             |
 
 ***
 
