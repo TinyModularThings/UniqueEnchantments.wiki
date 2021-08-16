@@ -11,6 +11,7 @@ Mining an oreGem, will consume Gold, but increase the drops.
 | Treasure:   | Yes              |
 | Rarity:     | Very_rare        |
 | Equipable:  | Tool             |
+| Tradeable:  | False            |
 
 ***
 
