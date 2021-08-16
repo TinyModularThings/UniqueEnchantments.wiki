@@ -9,6 +9,7 @@ The lower your Health, the higher your Damage.
 | Treasure:   | No               |
 | Rarity:     | Uncommon         |
 | Equipable:  | Weapon, Axe      |
+| Tradeable:  | True             |
 
 ***
 
