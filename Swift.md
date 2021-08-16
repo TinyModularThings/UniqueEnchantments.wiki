@@ -15,14 +15,13 @@ Player moves faster, but also consumes faster Hunger. Also increases Climbing Sp
 ### Formula: 
 
 ```
-[Speed] BaseMovementSpeedBonus + (BonusMovementSpeedBonusPerLvL * Level)
-[Climbing] [Speed] * 5
+[Speed] *= 1 + BaseMovementSpeedBonus + (BonusMovementSpeedBonusPerLvL * Level)
 ```
 
 |                         |             |
 | ---                     | :-:         |
-| BaseMovementSpeedBonus  | 3%          |
-| BonusMovementSpeedPerLvL| 6%          |
+| BaseMovementSpeedBonus  | 0.07        |
+| BonusMovementSpeedPerLvL| 0.04        |
 
 ***
 
@@ -32,4 +31,4 @@ N/A
 *** 
 
 ### Special Notes:
-Climbing increase is 5x of Speed increase.
+N/A
