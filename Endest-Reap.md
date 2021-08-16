@@ -1,6 +1,6 @@
 ## Effect:
 Deals bonus magic damage.  
-Gains a stack for every slain higher being.  
+Gains a stack for every slain 'higher being'.  
 Reaping Cap is equal to Player Level.
 
 ***
@@ -10,25 +10,27 @@ Reaping Cap is equal to Player Level.
 | Max. Level: | 4                |
 | Treasure:   | Yes              |
 | Rarity:     | Very_rare        |
-| Equipable:  | Weapon, Axe, Bow |
+| Equipable:  | Weapon, Axe, Bow, Hoe |
+| Tradeable:  | False            |
 
 ***
 
 ### Formula: 
 
 ```
-[BonusDamage] Level * BonusDamagePerLvL + (0.005 * Level * Reaped)  
+[BonusDamage] += Level * BonusDamagePerLvL + (ReapMultiplier * Level * Reaped)  
 [ReapedCap] PlayerLevel
 ```
 
 |                        |             |
 | ---                    | :-:         |
+| ReapMultiplier         | 0.005       |
 | BonusDamagePerLvL      | 0.7         |
 
 ***
 
 ### Incompatible:
-Sharpness, Spartan Weapon, Sage's Blessing, Mending, Ender Mending
+Sharpness, Ameliorated Sharpness, Spartan Weapon, Sage's Blessing, Mending, Ender Mending
 
 *** 
 
