@@ -9,14 +9,15 @@ Throwing a Trident against an Aquatic Resource replicates it, in exchange for ex
 | Treasure:   | Yes              |
 | Rarity:     | Rare             |
 | Equipable:  | Trident          |
+| Tradeable:  | False            |
 
 ***
 
 ### Formula: 
 
 ```
-[Amount] Level * (Random(Fortune/Looting + 1) + 1)
-[ExpConsume] Log10(BaseConsumption^Level)
+[Amount] = Level * (Random(Fortune/Looting + 1) + 1)
+[ExpConsume] -= Log10(10 + (BaseConsumption + Level)^Level)
 Default Blocks = [
 Coral Blocks,
 Sea Pickle,
@@ -31,7 +32,7 @@ Lily Pad
 ***
 
 ### Incompatible:
-N/A
+Poseidon's Blessing
 
 *** 
 
