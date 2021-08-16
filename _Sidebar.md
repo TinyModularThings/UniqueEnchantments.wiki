@@ -42,6 +42,7 @@
 
 ### [[Curses]]
 [[Death's Odium]]  
+[[Grimoire]]  
 [[Pestilence's Odium]]
 
 ## [[Utils Module \ Addon]]
