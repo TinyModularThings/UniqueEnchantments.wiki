@@ -1,5 +1,6 @@
 ## Effect:
-With this Enchantment you'll see Special Effects on Entities(Mobs or Players) if they have a specific Enchantment on them.
+With this Enchantment you'll see Special Effects on Entities(Mobs or Players) if they have a specific Enchantment on them.  
+[1.16+] Piglins won't be angered, except Brutes.
 
 ***
 
