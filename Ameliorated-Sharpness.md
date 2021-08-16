@@ -30,4 +30,4 @@ Bane of Arthropod, Sharpness, Smite, Ameliorated Bane of Arthropod, Ameliorated 
 *** 
 
 ### Special Notes:
-N/A
+Yes this is not supposed to be compatible with Hoes unlike other Ameliorated Enchantments, don't report this as a Bug :) 
