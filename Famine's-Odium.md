@@ -7,27 +7,28 @@ If no Food is found in your Inventory, the Player will take damage.
 
 |             |                  |
 | ---         | :-:              |
-| Max. Level: | 4                |
+| Max. Level: | 2                |
 | Treasure:   | Curse            |
 | Rarity:     | Uncommon         |
 | Equipable:  | Any Durability   |
+| Tradeable:  | True             |
 
 ***
 
 ### Formula: 
 
 ```
-[Frequency] DurationPerItem * (1 - Log10(ItemWithEnchantment))  
-[Hunger Value] Nourishment
-[Saturation] SaturationPerLvL * Level
-[Damage] Damage * Frequency
+[Frequency] = BaseDuration * (1 - Log10(ItemWithEnchantment))
+[HungerValue] = Nourishment * Log(2.8+(TotalEnchantmentLevel/16))
+[Saturation] = SaturationPerLvL * Level * Log(2.8+(TotalEnchantmentLevel/16))
+[Damage] = Damage * Frequency * Log(2.8+(TotalEnchantmentLevel/16))
 ```
 
 |                        |             |
 | ---                    | :-:         |
 | DurationPerItem        | 1200 Ticks  |
-| Nourishment            | 25%         |
-| SaturationPerLvL       | 20%         |
+| Nourishment            | 0.25        |
+| SaturationPerLvL       | 0.20        |
 | Damage                 | 0.00625     |
 
 ***
