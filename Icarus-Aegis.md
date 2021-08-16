@@ -16,12 +16,12 @@ Fall Damage by gliding can be negated by consuming Feathers.
 ### Formula: 
 
 ```
-[Consumption] ceil(BaseConsumption / Level)
+[Consumption] -= Consumption / Log(2+Level)
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| BaseConsumption        | 24          |
+| Consumption            | 24          |
 
 ***
 
@@ -31,4 +31,4 @@ N/A
 *** 
 
 ### Special Notes:
-Consumption can't go lower than 4
+N/A
