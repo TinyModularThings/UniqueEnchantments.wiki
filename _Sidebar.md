@@ -60,4 +60,7 @@
 
 [[Ares Fragment]]  
 [[Celestial Blessing]]  
+[[Golem Soul]]  
+[[Ifrit's Blessing]]  
+[[Ifrit's Judgement]]  
 [[Lunatic Despair]]  
