@@ -9,6 +9,7 @@ Living Animals/Passives wont drop anything but therefore replenish Hunger.
 | Treasure:   | Yes              |
 | Rarity:     | Rare             |
 | Equipable:  | Weapon, Bow, Axe |
+| Tradeable:  | True             |
 
 ***
 
