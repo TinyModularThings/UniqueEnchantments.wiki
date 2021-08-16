@@ -16,8 +16,7 @@
 [[Warrior's Grace]]  
 
 
-### [[Tool]]
-[[Demeter's Soul]]  
+### [[Tool]] 
 [[Ecological]]  
 [[Ender Librarian]]  
 [[Ender Mending]]  
@@ -48,6 +47,7 @@
 ## [[Utils Module \ Addon]]
 
 [[Climber]]  
+[[Demeter's Soul]]  
 [[Famine's Odium]]  
 [[Mounting Aegis]]  
 [[Phanes Regret]]  
