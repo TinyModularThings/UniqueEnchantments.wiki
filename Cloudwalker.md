@@ -10,6 +10,7 @@ This consumes Durability per second.
 | Treasure:   | Yes              |
 | Rarity:     | Very_rare        |
 | Equipable:  | Boots            |
+| Tradeable:  | False            |
 
 ***
 
