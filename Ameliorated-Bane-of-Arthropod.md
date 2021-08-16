@@ -9,6 +9,7 @@ An improved Version of the Vanilla "Bane of Arthropod" Enchantment, with increas
 | Treasure:   | Yes         |
 | Rarity:     | Rare        |
 | Equipable:  | Weapon, Axe, Hoe |
+| Tradeable:  | False       |
 
 ***
 
