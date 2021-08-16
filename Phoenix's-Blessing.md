@@ -1,24 +1,26 @@
 ## Effect:
-When died, will resurrect you with full Health and Hunger. Also grants 30 seconds of Regen
+When died, will resurrect you with full Health and Hunger. Also grants 30 seconds of Regen, nearby enemies will be set on fire
 
 ***
 
 |             |                  |
 | ---         | :-:              |
-| Max. Level: | 1                |
+| Max. Level: | 2                |
 | Treasure:   | Yes              |
 | Rarity:     | Rare             |
 | Equipable:  | Totem of Undying |
+| Tradeable:  | True             |
 
 ***
 
 ### Formula: 
 
-N/A
+[Range] = BaseRange + RangePerLvL * Level
 
 |                        |             |
 | ---                    | :-:         |
-| N/A                    | N/A         |
+| BaseRange              | 3.0         |
+| RangePerLvL            | 0.25        |
 
 ***
 
