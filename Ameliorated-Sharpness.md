@@ -9,6 +9,7 @@ An improved Version of the Vanilla "Sharpness" Enchantment.
 | Treasure:   | Yes              |
 | Rarity:     | Rare             |
 | Equipable:  | Weapon, Axe      |
+| Tradeable:  | False            |
 
 ***
 
