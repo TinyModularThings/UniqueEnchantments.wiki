@@ -1,5 +1,5 @@
 ## Effect:
-Look at all them Endermans.
+Look at all them Endermans. Looking at them prevents them from Teleporting and aggro'ing.
 
 ***
 
@@ -9,6 +9,7 @@ Look at all them Endermans.
 | Treasure:   | No               |
 | Rarity:     | Uncommon         |
 | Equipable:  | Helmet           |
+| Tradeable:  | False            |
 
 ***
 
