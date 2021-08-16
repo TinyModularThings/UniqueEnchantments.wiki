@@ -10,6 +10,7 @@ Rocket Flight Duration increased.
 | Treasure:   | Yes              |
 | Rarity:     | Very_rare        |
 | Equipable:  | Elytra           |
+| Tradeable:  | True             |
 
 ***
 
@@ -21,8 +22,8 @@ Rocket Flight Duration increased.
 
 |                        |             |
 | ---                    | :-:         |
-| BaseBonusFlightDuration| 5%          |
-| AdditionalBonusFlightDuration| 15%   |
+| BaseBonusFlightDuration| 0.05%       |
+| AdditionalBonusFlightDuration| 0.15% |
 
 ***
 
