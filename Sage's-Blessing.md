@@ -9,6 +9,7 @@ Increases XP per Level, but also increases exhaustion.
 | Treasure:   | No               |
 | Rarity:     | Common           |
 | Equipable:  | non-Armor Durability-based|
+| Tradeable:  | False            |
 
 ***
 
