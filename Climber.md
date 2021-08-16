@@ -10,19 +10,20 @@ You're not allowed to move meanwhile.
 | Treasure:   | Yes              |
 | Rarity:     | Uncommon         |
 | Equipable:  | ARMOR_LEGS       |
+| Tradeable:  | True             |
 
 ***
 
 ### Formula: 
 
 ```
-[WaitingTime] MinWaitingTime + [BlockFactor * NumBlocks / Level]
-[BlockFactor] Ladder = 0.1, Scaffolding & Vines = 0.25, Default = 0.25
+[WaitingTime] MinWaitingTime + [BlockFactor * NumBlocks / Level] {Ticks}
+[BlockFactor] Ladder = 2.25, Scaffolding & Vines = 5.0, Default = 5.0
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| MinWaitingTime         | 0.5         |
+| MinWaitingTime         | 10.0        |
 
 
 ***
