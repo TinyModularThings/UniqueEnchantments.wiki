@@ -1,6 +1,5 @@
 ## Effect:
-Every hit can either increase or decrease your damage dealt.  
-Chance increases with PlayerLevel
+Every Hit can either increase or decrease your Damage dealt. Chance increases with Player level but the tool consumes more durability
 
 ***
 
@@ -16,8 +15,9 @@ Chance increases with PlayerLevel
 ### Formula: 
 
 ```
-[Damage] Log(3+(Level*((1+TargetArmor+TargetArmorToughness)*ArmorPercentage)))
-[Chance] BaseChance+((Log(PlayerLevel^Level)*ChanceMult)/100)
+[Damage] *= Log(2.8+(Level*((1+Armor+ArmorToughness)*ArmorPercentage)))
+[Chance] = BaseChance + ((log(PlayerLevel * Level) * ChanceMult)^3)/10000
+[Durability] -= ceil(log(PlayerLevel * Level * DurabilityScaling)/(1+UnbreakingLevel))
 ```
 
 |                        |             |
@@ -25,6 +25,7 @@ Chance increases with PlayerLevel
 | ArmorPercentage        | 0.6         |
 | BaseChance             | 0.5         |
 | ChanceMult             | 3.258       |
+| DurabilityScaling      | 1.0         |
 
 ***
 
