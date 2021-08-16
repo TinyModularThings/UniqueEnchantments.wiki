@@ -9,6 +9,7 @@ An improved Version of the Vanilla "Mending" Enchantment. It stores exceeding Ex
 | Treasure:   | Yes              |
 | Rarity:     | Very_rare        |
 | Equipable:  | non-Armor Durability |
+| Tradeable:  | False            |
 
 ***
 
@@ -21,8 +22,8 @@ An improved Version of the Vanilla "Mending" Enchantment. It stores exceeding Ex
 
 |                         |             |
 | ---                     | :-:         |
-| BaseEXPCollection       | 25%         |
-| BonusEXPCollectionPerLvL| 25%         |
+| BaseEXPCollection       | 55%         |
+| BonusEXPCollectionPerLvL| 15%         |
 | CapPerLvL               | 250         |
 
 ***
