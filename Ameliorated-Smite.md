@@ -9,6 +9,7 @@ An improved Version of the Vanilla "Smite" Enchantment, with increase Damage and
 | Treasure:   | Yes         |
 | Rarity:     | Rare        |
 | Equipable:  | Weapon, Axe, Hoe |
+| Tradeable:  | False       |
 
 ***
 
