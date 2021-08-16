@@ -1,5 +1,5 @@
 ## Effect:
-With every consecutive Hit on the same target will increase your Damage.
+With every consecutive Hit on the same target will increase your Damage. 
 
 ***
 
@@ -9,6 +9,7 @@ With every consecutive Hit on the same target will increase your Damage.
 | Treasure:   | No               |
 | Rarity:     | Rare             |
 | Equipable:  | Weapon, Axe, Hoe |
+| Tradeable:  | True             |
 
 ***
 
