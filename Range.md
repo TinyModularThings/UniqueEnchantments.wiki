@@ -10,6 +10,7 @@ However Damage and Mining Speed is reduced when the bonus Range is in use.
 | Treasure:   | No               |
 | Rarity:     | Common           |
 | Equipable:  | Weapon, Axe, Tool|
+| Tradeable   | False            |
 
 ***
 
@@ -22,8 +23,8 @@ However Damage and Mining Speed is reduced when the bonus Range is in use.
 
 |                        |             |
 | ---                    | :-:         |
-| BaseBonusRange         | 1.0         |
-| BonusRangePerLvL       | 0.25        |
+| BaseBonusRange         | 0.8         |
+| BonusRangePerLvL       | 0.3         |
 | BaseReduction          | 0.2         |
 | ReductionDivPerLvL     | 0.4         |
 
