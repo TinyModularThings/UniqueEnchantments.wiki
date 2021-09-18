@@ -16,8 +16,8 @@ Living Animals/Passives wont drop anything but therefore replenish Hunger.
 ### Formula: 
 
 ```
-[Replenishment] BaseNourishment + Level * BonusNourishment * Random(Looting + 1)
-[Saturation] Level * Bonus SaturationPerLvL * (Random(Fortune/Looting + 1) + 1)
+[Replenishment] = (BaseNourishment + (Level * BonusNourishmentPerLvL) + (Random(Looting + 1) * BonusNourishmentPerLvL)) * (1+isTargetBurning)
+[Saturation] = (Level * BonusSaturationPerLvL + (Random(Looting + 1) * BonusSaturationPerLvL)) * (1+isTargetBurning)
 ```
 
 |                        |             |
