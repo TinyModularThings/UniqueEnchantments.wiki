@@ -20,12 +20,13 @@ Reaping Cap is equal to Player Level.
 ```
 [BonusDamage] += Level * BonusDamagePerLvL + (ReapMultiplier * Level * Reaped)  
 [ReapedCap] PlayerLevel
+[HigherBeings] 8:Ender Dragon, 3:Wither, 1:Shulker, 2:Ravager, 1:Evoker, 5:Elder Guardian
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| ReapMultiplier         | 0.005       |
-| BonusDamagePerLvL      | 0.7         |
+| ReapMultiplier         | 0.01        |
+| BonusDamagePerLvL      | 0.5         |
 
 ***
 
@@ -37,4 +38,3 @@ Sharpness, Ameliorated Sharpness, Spartan Weapon, Sage's Blessing, Mending, Ende
 ### Special Notes:
 With Player Level 200, the Player can gain 200 Reaped Stacks.
 If the Player then proceeds to have a lower Level(say by Enchanting) the Reaped Stacks won't decrease, but can't increase unless the Level is high enough.  
-Higher beings: Ender Dragon, Wither, Shulker, Ravager, Evoker, Elder Guardian
