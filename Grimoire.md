@@ -36,3 +36,4 @@ Mending, Ender Mending
 ### Special Notes:
 This adds Levels on other Enchantments applied on the Items (including Curses)
 However, an Item that has this Enchantment can not despawn, burn, be disenchanted or enchanted(Anvil). And when SOMETHING holds it, the Enchantment will recognize it, as it's Owner. Using an Item with this Enchantment and it doesnt recognize you, will hurt you. It can recognize Mobs. 
+Once this Enchantment is on an Item it will remember all Enchantments + Level, if anything changes while Grimoire is still on the Tool all Changes after getting Grimoire on it, will be reverted
