@@ -16,12 +16,14 @@ You now are bouncy and won't land on ground normally. Instead you now bounce off
 ### Formula: 
 
 ```
-[Durability] -= ((FallDistance-2)*DurabilityLossMultiplier)/(FeatherFallingLevel+Level) 
+[FallDistance] *= FallDistance/log10(15.5+FallDistance*FallDistanceScaling) * -1
+[Durability] -= ((FallDistance-2)*DurabilityLossMultiplier)/sqrt(FeatherFallingLevel+Level)
 ```
 
-|                        |             |
-| ---                    | :-:         |
-| DurabilityLossMultiplier| 3          |
+|                           |             |
+| ---                       | :-:         |
+| FallDistanceScaling       | 1.0         |
+| DurabilityLossMultiplier  | 3           |
 
 ***
 
