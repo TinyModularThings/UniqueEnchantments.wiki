@@ -16,15 +16,18 @@ Continued mining will further increase your Mining Speed per Block mined. Accele
 ### Formula: 
 
 ```
-[MiningSpeed] *= Log10(10+((BlocksMined * MiningSpeedMultiplier) / Level)) 
-[BlocksMinedCap] = BaseBlocksMinedCap*Level^2
-[BlocksMinedStack] = Level
+[MiningSpeedFlat] += ([BlocksMined] * MiningSpeedFlatMultiplier)/(1+MiningSpeedPreMomentum)^0.25
+[MiningSpeedPercent] *= 1 + (sqrt([BlocksMined] * MiningSpeedPercentMultiplier))/Level)
+[BlocksMinedCap] = BaseBlocksMinedCap*(Level*CapLevelScaling)^2
+[BlocksMined] = (Hardness * (1 + (Level^2/100)))^(1+(Level/100))
 ```
 
-|                        |             |
-| ---                    | :-:         |
-| MiningSpeedMultiplier  | 0.575       |
-| BaseBlocksMinedCap     | 3           |
+|                              |             |
+| ---                          | :-:         |
+| MiningSpeedFlatMultiplier    | 2.0         |
+| MiningSpeedPercentMultiplier | 0.003       |
+| BaseBlocksMinedCap           | 41          |
+| CapLevelScaling              | 1.0         |
 
 ***
 
@@ -34,4 +37,4 @@ N/A
 *** 
 
 ### Special Notes:
-BlocksMined and BlocksMinedCap cant got beyond 65535
+Block Hardness can not go beyond 1000 for this Enchantment
