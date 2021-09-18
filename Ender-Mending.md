@@ -1,11 +1,13 @@
 ## Effect:
-An improved Version of the Vanilla "Mending" Enchantment. It stores exceeding Experience in the Tool and will distribute thus Experience to active Items(Armor, MainHand, OffHand) which have either "Mending" or "Ender Mending" Enchantment.
+Distributes all experience gain to all active Items with certain Enchantments.  
+Exceeding Experience will be stored in a Cache.  
+If the Cache is filled to a certain extent it will start distributing Experience to any Item in Default Player Inventory with Mending the specified Enchantments.
 
 ***
 
 |             |                  |
 | ---         | :-:              |
-| Max. Level: | 3                |
+| Max. Level: | 5                |
 | Treasure:   | Yes              |
 | Rarity:     | Very_rare        |
 | Equipable:  | non-Armor Durability |
@@ -16,15 +18,16 @@ An improved Version of the Vanilla "Mending" Enchantment. It stores exceeding Ex
 ### Formula: 
 
 ```
-[EXPCollection] BaseEXPCollection + (BonusEXPCollectionPerLvL * Level)
-[StorageCap] CapPerLvL * Level
+[InventoryTreshhold]  1/(1+((Level*TreshholdLevelScaling)/100)) 
+[StorageCap] ceil(DefaultStorage * StorageMultiplierBase^sqrt(Level)) 
+[Enchantments] Mending, Ender Mending, Grimoire (configurable) 
 ```
 
 |                         |             |
 | ---                     | :-:         |
-| BaseEXPCollection       | 55%         |
-| BonusEXPCollectionPerLvL| 15%         |
-| CapPerLvL               | 250         |
+| TreshholdLevelScaling   | 1.0         |
+| DefaultStorage          | 250         |
+| StorageMultiplierBase   | 1.72        |
 
 ***
 
