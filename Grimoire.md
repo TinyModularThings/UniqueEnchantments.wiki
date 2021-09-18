@@ -17,6 +17,7 @@ Improves Enchantments the more knowledge you get.
 
 ```
 [EnchantmentLevel] += floor(log((StartLevel+PlayerLevel)*Level)*LevelScaling-StepSkip) 
+[UnaffectedEnchantments] Efficiency, Fortune, Looting, Midas Blessing, Endest Reap, Multishot, Mending, Silk Touch (configurable)
 ```
 
 |                        |             |
