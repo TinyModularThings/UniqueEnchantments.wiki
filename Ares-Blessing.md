@@ -17,7 +17,7 @@ However Magic & Fall Damage bypass it.
 ### Formula: 
 
 ```
-[Durability] -= DamageReceived * DurabilityDamage / Log(Level+1) 
+[Durability] -= DamageReceived * DurabilityDamage / Ln(1+Level) 
 ```
 
 |                        |             |
