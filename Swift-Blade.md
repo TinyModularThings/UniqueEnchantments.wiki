@@ -16,7 +16,7 @@ You deal increased Damage, with higher Attack Speed
 ### Formula: 
 
 ```
-[Damage] *= log10(10+(1.6 + Log(AttackSpeed) / AttackSpeedComparison)*log(Level^2))
+[Damage] *= log10(10+(1.6 + Log(AttackSpeed) / AttackSpeedComparison)*ln(Level^2))
 ```
 
 |                        |             |
