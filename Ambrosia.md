@@ -17,7 +17,7 @@ Food and Potions will turn into the best thing you've ever tasted.
 
 ```
 [SaturationGain] = Level (capped 20)
-[SaturationDuration] = BaseTickDuration + (Log((1+PlayerLevel*Level)^6 ) *DurationMultiplier) {Ticks}
+[SaturationDuration] = BaseTickDuration + (Ln((1+PlayerLevel*Level)^6 ) * DurationMultiplier) {Ticks}
 ```
 
 |                                |             |
