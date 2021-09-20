@@ -16,7 +16,7 @@ Deal % bonus magic damage when wielding a shield.
 ### Formula: 
 
 ```
-[Damage] *= 1 + PercentualDamage * log((AttackDamage^2 / AttackSpeed) * Level) 
+[Damage] *= 1 + PercentualDamage * ln((AttackDamage^2 / AttackSpeed) * Level) 
 ```
 
 |                        |             |
