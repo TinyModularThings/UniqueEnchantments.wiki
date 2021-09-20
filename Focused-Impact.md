@@ -16,7 +16,7 @@ The lower the Attack Speed of your Weapon, the higher the Damage it deals.
 ### Formula: 
 
 ```
-[Damage] *= 1 + Log10((AttackSpeedComparison/AttackSpeed)^2 * Log(6+Level))
+[Damage] *= 1 + Log10((AttackSpeedComparison/AttackSpeed)^2 * Ln(6+Level))
 ```
 
 |                        |             |
