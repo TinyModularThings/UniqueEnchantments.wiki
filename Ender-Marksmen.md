@@ -17,7 +17,7 @@ If an arrow Hits a target, the bow will replenish a certain amount of durability
 ### Formula: 
 
 ```
-[Replenishment] += floor(DurabilityPerHit * log(2.8+Level))
+[Replenishment] += floor(DurabilityPerHit * ln(2.8+Level))
 ```
 
 |                        |             |
