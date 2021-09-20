@@ -16,9 +16,9 @@ Receive a Damage Boost, also hurt yourself.
 ### Formula: 
 
 ```
-[DamageBoost] *= 1 + BonusPercentDamageDealt{Magic Damage}  * Log(2.8+TotalEnchantmentLevel)
-[SelfDamage] -= PercentDamageDealtReceived{Weapon Damage} * Log(2.8+TotalEnchantmentLevel)
-[SelfDamageMagic] = MagicDamageReceived{Magic Damage} * Log(2.8+TotalEnchantmentLevel)
+[DamageBoost] *= 1 + BonusPercentDamageDealt{Magic Damage}  * Ln(2.8+TotalCurseLevelOfType)
+[SelfDamage] -= PercentDamageDealtReceived{Weapon Damage} * Ln(2.8+TotalCurseLevelOfType)
+[SelfDamageMagic] = MagicDamageReceived{Magic Damage} * Ln(2.8+TotalCurseLevelOfType)
 ```
 
 |                        |             |
