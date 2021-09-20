@@ -17,7 +17,7 @@ Standing near Flowers or Leaves will restore Health over time, as long as the Pl
 
 ```
 [Healing] BaseHealing + (BonusHealingPerLvL * Level)
-[Frequency] BaseDuration / Log(Level + 1.1) {Ticks}
+[Frequency] BaseDuration / Ln(1.1 + Level) {Ticks}
 ```
 
 |                        |             |
