@@ -18,7 +18,7 @@ Can also be triggered by mining.
 ### Formula: 
 
 ```
-[Duration] (Potion)BaseDuration * Log((HitScalar + 0.5) * Level) {Ticks}
+[Duration] (Potion)BaseDuration * Ln((HitScalar + 0.5) * Level) {Ticks}
 [Potions] Potion;StartEnchantmentLvL;StartPotionLvL;PotionLvLPerEnchantLvL;BaseDuration;Fighting;Mining  
 
 minecraft:regeneration;1;0;0.25;10;true;false 
