@@ -14,9 +14,9 @@ When died, will resurrect you with full Health and Hunger. Also grants 30 second
 ***
 
 ### Formula: 
-
+```
 [Range] = BaseRange + RangePerLvL * Level
-
+```
 |                        |             |
 | ---                    | :-:         |
 | BaseRange              | 3.0         |
