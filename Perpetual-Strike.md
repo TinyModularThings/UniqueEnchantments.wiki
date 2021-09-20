@@ -16,7 +16,7 @@ With every consecutive Hit on the same target will increase your Damage.
 ### Formula: 
 
 ```
-[FlatDamage] += ((1+((DamageBonusPerHit*HitCounter)/log(2.8+AttackSpeed))^1.4)-1)*Level*FlatDamageLevelScaling  
+[FlatDamage] += ((1+((DamageBonusPerHit*HitCounter)/ln(2.8+AttackSpeed))^1.4)-1)*Level*FlatDamageLevelScaling  
 [PercentDamage] *= Log10(10 + ([FlatDamage]/log10(1+AttackDamage)) * PercentualDamageMultiplier)  
 ```
 
