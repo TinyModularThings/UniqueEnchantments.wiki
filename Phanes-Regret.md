@@ -16,7 +16,7 @@ Has a Chance to deny any Health Gain, such as Totem of Undying.
 ### Formula: 
 
 ```
-[Frequency] = DenyChance * Log(2.8+TotalEnchantmentLevel^3)
+[Frequency] = DenyChance * Ln(2.8+TotalCurseLevelOfType^3)
 ```
 
 |                        |             |
