@@ -18,10 +18,10 @@ If no Food is found in your Inventory, the Player will take damage.
 ### Formula: 
 
 ```
-[Frequency] = BaseDuration * (1 - Log10(ItemWithEnchantment))
-[HungerValue] = Nourishment * Log(2.8+(TotalEnchantmentLevel/16))
-[Saturation] = SaturationPerLvL * Level * Log(2.8+(TotalEnchantmentLevel/16))
-[Damage] = Damage * Frequency * Log(2.8+(TotalEnchantmentLevel/16))
+[Frequency] = BaseDuration * (1 - Log10(TotalCurseLevelOfType))
+[HungerValue] = Nourishment * Ln(2.8+(TotalCurseLevelOfType/16))
+[Saturation] = SaturationPerLvL * Level * Ln(2.8+(TotalCurseLevelOfType/16))
+[Damage] = DamageFactor * Frequency * Ln(2.8+(TotalCurseLevelOfType/16))
 ```
 
 |                        |             |
@@ -29,7 +29,7 @@ If no Food is found in your Inventory, the Player will take damage.
 | DurationPerItem        | 1200 Ticks  |
 | Nourishment            | 0.25        |
 | SaturationPerLvL       | 0.20        |
-| Damage                 | 0.00625     |
+| DamageFactor           | 0.00625     |
 
 ***
 
