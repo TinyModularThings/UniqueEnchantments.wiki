@@ -17,7 +17,7 @@ Lost HP will be granted back, as long as this Enchantment is on an active Slot.
 
 ### Formula: 
 ```
-[HP Lost] = BaseLose * Ln(2.8+(TotalCurseLevel/16))
+[HP Lost] = BaseLose * Ln(2.8+(TotalCurseLevelOfType/16))
 ```
 |                        |             |
 | ---                    | :-:         |
