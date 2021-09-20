@@ -17,7 +17,7 @@ Chance increases with Player level but the tool consumes more durability
 ### Formula: 
 
 ```
-[DamageFactor] = log(1+sqrt(PlayerLevel*Level^2)*(1+(EnemyArmor+EnemyToughness*2.5)*ArmorPercentage)) / (100*AttackSpeed)
+[DamageFactor] = ln(1+sqrt(PlayerLevel*Level^2)*(1+(EnemyArmor+EnemyToughness*2.5)*ArmorPercentage)) / (100*AttackSpeed)
 [MaxRolls] = floor(sqrt(Level*PlayerLevel)*RollsLevelScaling)+ BaseRolls
 [PosRolls] = Random(MaxRolls, 1)
 [NegRolls] = MaxRolls - [PosRolls] 
