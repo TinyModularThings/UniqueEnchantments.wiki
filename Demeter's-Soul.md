@@ -19,10 +19,10 @@ P.S. having 4 marked crops, means every crop will be harvested every 4 seconds. 
 ***
 
 ### Formula: 
-
+```
 [Frequency] BaseDuration / Log10(10+Level*LevelScaling) {Ticks}
 [HarvestCap] BaseCap + CapPerLevel * Level
-
+```
 |                        |             |
 | ---                    | :-:         |
 | BaseDuration           | 20          |
