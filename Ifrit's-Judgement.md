@@ -20,7 +20,7 @@ Shift-rightclicking a Chest will make all rewards go straight into the Chest.
 ```
 [FireDamage] = BaseFireDamageReceived + (BonusFireDamageReceivedPerItem * TotalCurseLevelOfType) * Log(2.8+(TotalCurseLevelOfType/16))
 [LavaDamage] = BaseLavaDamageReceived + (BonusLavaDamageReceivedPerItem * TotalCurseLevelOfType) * Log(2.8+(TotalCurseLevelOfType/16))
-[Duration] = BaseDuration + (BonusDurationPerItem * ItemWithEnchantment)
+[Duration] = BaseDuration + (BonusDurationPerItem * TotalCurseLevelOfType)
 ```
 
 |                                |             |
