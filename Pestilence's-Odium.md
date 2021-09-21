@@ -1,5 +1,5 @@
 ## Effect:
-Non-hostile Entities in your area will be continuosly damaged, and won't drop Loot.
+Non-hostile Entities in your area will be continuously damaged
 
 ***
 
