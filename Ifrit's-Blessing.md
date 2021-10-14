@@ -7,8 +7,8 @@ Hitting a burning Entity will deal additional damage. Bonus is doubled if you ar
 | ---         | :-:         |
 | Max. Level: | 5           |
 | Treasure:   | No          |
-| Rarity:     | Common      |
-| Equipable:  | Chestplate  |
+| Rarity:     | True        |
+| Equipable:  | Weapon, Axe, Bow, Crossbow|
 | Tradeable:  | True        |
 
 ***
