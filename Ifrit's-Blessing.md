@@ -16,7 +16,7 @@ Hitting a burning Entity will deal additional damage. Bonus is doubled if you ar
 ### Formula: 
 
 ```
-[Damage] *= 1 + BaseDamageBonus * ln(2.8 + DamageBonusPerLvL * Level)
+[Damage] *= (1 + BaseDamageBonus * ln(2.8 + DamageBonusPerLvL * Level))^(1+isPlayerBurning)
 ```
 
 |                           |             |
