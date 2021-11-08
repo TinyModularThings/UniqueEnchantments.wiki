@@ -1,0 +1,40 @@
+## Effect:
+Shift-Rightclicking will cause you to resonate with nearby Ores, giving you an Indicator of their location but has to stabilize again. Using this again while the Item stabilizes you'll take Damage.
+
+***
+
+|             |                  |
+| ---         | :-:              |
+| Max. Level: | 4                |
+| Treasure:   | No               |
+| Rarity:     | Uncommon         |
+| Equipable:  | Tools            |
+| Tradeable:  | False            |
+
+***
+
+### Formula: 
+
+```
+[Range] = BaseRange + sqrt(RangePerLvL*Level*sqrt(PlayerLevel))
+[Cooldown] = CooldownValue
+[Damage] -= 0.5*CounterWhileUnavaiable {MagicDamage}
+```
+
+
+
+|                         |             |
+| ---                     | :-:         |
+| BaseRange               | 5.0 Blocks  |
+| RangePerLvL             | 0.6 Blocks  |
+| CooldownValue           | 400 Ticks   |
+***
+
+### Incompatible:
+N/A
+
+*** 
+
+### Special Notes:
+Plays a Sound at the Ores location.  
+If you have Treasurer's Eyes equipped, it'll show you their location.
