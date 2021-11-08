@@ -40,6 +40,6 @@ Alchemist's Grace, Mending, Ender Mending
 *** 
 
 ### Special Notes:
-The Amount in the Map is randomized between 1 and the Value.
-Item not included in the List, are converted into EXP.
-Transmutation that can not be covered by Redstone, use Durability instead.
+The Amount in the Map is randomized between 1 and the Value.  
+Item not included in the List, are converted into EXP.  
+Transmutation that can not be covered by Redstone, use Durability instead.  
