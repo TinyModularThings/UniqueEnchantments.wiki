@@ -47,15 +47,22 @@
 
 ## [[Utils Module \ Addon]]
 
+[[Adept]]  
+[[Alchemist's Blessing]]  
 [[Ambrosia]]  
+[[Anemoi Fragment]]  
 [[Climber]]  
 [[Demeter's Soul]]  
 [[Essence of Slime]]  
 [[Famine's Odium]]  
 [[Mounting Aegis]]  
+[[Pegasus Soul]]  
 [[Phanes Regret]]  
 [[Poseidon's Soul]]  
+[[Reinforced]]  
+[[Resonance]]  
 [[Rocket Man]]  
+[[Sage's Soul]]  
 [[Sleipnir's Grace]]  
 [[Thick Pick]]  
 
