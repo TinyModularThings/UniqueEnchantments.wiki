@@ -16,14 +16,13 @@ Standing near Flowers or Leaves will restore Health over time, as long as the Pl
 ### Formula: 
 
 ```
-[Healing] BaseHealing + (BonusHealingPerLvL * Level)
-[Frequency] BaseDuration / Ln(1.1 + Level) {Ticks}
+[BlockFactor] = Unique Types of Logs<2>, Leaves<1> and Flowers<3>
+[Healing] += Log(7.89 + Sqrt(BlockFactor)^Log(1+Level))-2
+[Frequency] = BaseDuration / Ln(1.1 + Level) {Ticks}
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| BaseHealing            | 0.6         |
-| BonusHealingPerLvL     | 0.2         |
 | BaseDuration           | 240         |
 
 ***
