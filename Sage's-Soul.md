@@ -45,8 +45,8 @@ N/A
 *** 
 
 ### Special Notes:
-MiningSpeed and AttackSpeed&DrawSpeed will only be applied by your MainHand
-Armor & Armor Toughness will be applied on all active Slots.
-UsageSpeed refers to anything that uses the vanilla rightclick(hold) event, like bows, trident, potions and such.
-The EXP required to transfer to the Item is equal to Experience of LvL: (CurrentItemLevel + 5)
-e.g. if your Item is Level 100, and you want to increase it, you'd need the experience of PlayerLevel 105
+MiningSpeed and AttackSpeed&DrawSpeed will only be applied by your MainHand  
+Armor & Armor Toughness will be applied on all active Slots.  
+UsageSpeed refers to anything that uses the vanilla rightclick(hold) event, like bows, trident, potions and such.  
+The EXP required to transfer to the Item is equal to Experience of LvL: (CurrentItemLevel + 5)  
+e.g. if your Item is Level 100, and you want to increase it, you'd need the experience of PlayerLevel 105  
