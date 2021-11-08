@@ -16,12 +16,12 @@ Grants you more Health.
 ### Formula: 
 
 ```
-[Health] += HealthPerLvL * Level
+[Health] *= 1+(log10(100+(BaseFactorPerLevel*Level)+sqrt(PlayerLevel*LevelScaling))-2)
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| HealthPerLvL           | 1.0         |
+| BaseFactorPerLevel     | 5.0         |
 
 ***
 
