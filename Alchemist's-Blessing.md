@@ -21,9 +21,9 @@ Shift-Rightclicking an Anvil will consume all of your Redstone in your Inventory
 [ExperienceSize] = ceil(sqrt(Level*BaseExperienceScaling)+sqrt(Random(Level*BonusExperienceScaling))) 
 
 inputItem,outputItem,amount
-minecraft:iron_ingot, minecraft:gold_nugget;1
-minecraft:sugar, minecraft:gunpowder;1
-minecraft:wheat, minecraft:string;2
+minecraft:iron_ingot, minecraft:gold_nugget,1
+minecraft:sugar, minecraft:gunpowder,1
+minecraft:wheat, minecraft:string,2
 ```
 
 |                        |             |
