@@ -17,8 +17,8 @@ This consumes Durability per second.
 ### Formula: 
 
 ```
-[Duration] BaseDuration + BonusDurationPerLvL * Level {Ticks}
-[DurabilityLoss] 1 Per (Level) seconds
+[Duration] = (BaseDuration + BonusDurationPerLvL * Level)*((3+LevitationLevel)*hasLevitation + 1) {Ticks}
+[DurabilityLoss] = (20*sqrt(level))/(1+LevitationLevel)
 ```
 
 |                        |             |
