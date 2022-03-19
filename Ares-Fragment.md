@@ -37,7 +37,7 @@ Chance increases with Player level but the tool consumes more durability
 ***
 
 ### Incompatible:
-Berserker, Alchemist's Grace, Mending, Ender Mending
+Berserker, Alchemist's Grace, Mending, Ender Mending, Ares Grace
 
 *** 
 
