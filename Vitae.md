@@ -16,12 +16,13 @@ Grants you more Health.
 ### Formula: 
 
 ```
-[Health] *= 1+(log10(100+(BaseFactorPerLevel*Level)+sqrt(PlayerLevel*LevelScaling))-2)
+[Health] *= log10(100+(BaseFactorPerLevel*Level)+(PlayerLevel*LevelScaling)^(1/3))-1
 ```
 
 |                        |             |
 | ---                    | :-:         |
 | BaseFactorPerLevel     | 5.0         |
+| LevelScaling           | 1.0         |
 
 ***
 
@@ -32,4 +33,4 @@ Ares Blessing
 
 ### Special Notes:
 The increase is in HP, not Heart.
-1 Heart = 2 HP
+Health in percent bonus
