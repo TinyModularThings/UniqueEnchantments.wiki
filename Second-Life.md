@@ -1,5 +1,5 @@
 ## Effect:
-If an Item reaches 1 Durability it'll restore a part of it's durability. Every restore reduces this Enchantment Level by 1
+If an Item reaches 10 Durability it'll restore a part of it's durability. Every restore reduces this Enchantment Level by 1
 
 ***
 
