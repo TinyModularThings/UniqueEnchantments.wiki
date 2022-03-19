@@ -32,5 +32,4 @@ N/A
 *** 
 
 ### Special Notes:
-Order: Chestplate --> Leggings --> Feet
-Helmet wont be targeted
+N/A
