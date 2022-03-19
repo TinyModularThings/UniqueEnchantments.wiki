@@ -27,7 +27,7 @@ Creates a Shield that restores Durability but decreases Attack Speed & Mining Sp
 
 |                         |             |
 | ---                     | :-:         |
-| BaseShieldTicks         | 3600 Ticks  |
+| BaseShieldTicks         | 4800 Ticks  |
 | BaseReduction           | 0.95        |
 ***
 
