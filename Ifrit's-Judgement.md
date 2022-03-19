@@ -9,7 +9,7 @@ Shift-rightclicking a Chest will make all rewards go straight into the Chest.
 | ---         | :-:         |
 | Max. Level: | 2           |
 | Treasure:   | No | Curse  |
-| Rarity:     | Common      |
+| Rarity:     | Rare        |
 | Equipable:  | WEAPON, Axe, Tool, Bow, Hoe |
 | Tradeable:  | False       |
 
