@@ -17,16 +17,16 @@ However Damage and Mining Speed is reduced when the bonus Range is in use.
 ### Formula: 
 
 ```
-[Range] BaseBonusRange + BonusRangePerLvL * Level
-[Reduction] BaseReduction / (ReductionDivPerLvL * Level)
+[Range] += BaseBonusRange + (BonusRangePerLvL * Level)
+[Reduction] *= 1 - (BaseMiningFatique / (MiningFatiqueReductionPerLvL * Log(Level+1))) 
 ```
 
 |                        |             |
 | ---                    | :-:         |
 | BaseBonusRange         | 0.8         |
 | BonusRangePerLvL       | 0.3         |
-| BaseReduction          | 0.2         |
-| ReductionDivPerLvL     | 0.4         |
+| BaseReduction          | 1.0         |
+| ReductionDivPerLvL     | 2.0         |
 
 ***
 
