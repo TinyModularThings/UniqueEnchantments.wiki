@@ -9,7 +9,7 @@ If no Food is found in your Inventory, the Player will take damage.
 | ---         | :-:              |
 | Max. Level: | 2                |
 | Treasure:   | Curse            |
-| Rarity:     | Uncommon         |
+| Rarity:     | Very_rare        |
 | Equipable:  | Any Durability   |
 | Tradeable:  | True             |
 
