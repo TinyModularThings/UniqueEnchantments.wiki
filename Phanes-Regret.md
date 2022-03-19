@@ -1,5 +1,5 @@
 ## Effect:
-Has a Chance to deny any Health Gain, such as Totem of Undying.
+With every dmg received saves your current HP. With every heal or dmg received reverts a Portion
 
 ***
 
@@ -7,7 +7,7 @@ Has a Chance to deny any Health Gain, such as Totem of Undying.
 | ---         | :-:              |
 | Max. Level: | 2                |
 | Treasure:   | Curse            |
-| Rarity:     | Uncommon         |
+| Rarity:     | Rare             |
 | Equipable:  | Any              |
 | Tradeable:  | True             |
 
@@ -16,12 +16,13 @@ Has a Chance to deny any Health Gain, such as Totem of Undying.
 ### Formula: 
 
 ```
-[Frequency] = DenyChance * Ln(2.8+TotalCurseLevelOfType^3)
+[Gain] += (OldHealth-CurrentHealth) * (1-(1/(log(2.8+TotalEnchantmentLevel))))
+[ExperienceConsume] -= abs(max(OldHealth-CurrentHealth, DamageReceivedPreArmor))
 ```
 
 |                        |             |
 | ---                    | :-:         |
-| DenyChance             | 0.125       |
+| N/A                    | N/A         |
 
 ***
 
