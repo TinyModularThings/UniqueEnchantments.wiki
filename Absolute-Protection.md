@@ -37,6 +37,9 @@ Blast Protection [Any]
 Fire Protection [Any]
 Projectile Protection [Any]
 ```
+
+### Calculation:
+``lowest level of Bases used ``
 ***
 
 ### Incompatible:
