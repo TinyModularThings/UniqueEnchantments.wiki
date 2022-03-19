@@ -21,27 +21,21 @@ Shift-rightclick to consume ender-related items. Killing an Entity, saves its So
 [EnergyConsume] -= ceil(sqrt(level))
 [Drops] += log10(1+HigherSoul*Level)
 [Experience] *= log10(100+(Level*sqrt((HigherSouls * HigherSoulsExperienceScaling)+(MobSouls * MobSoulExperienceScaling)^2))) 
-```
-|                        |             |
-| ---                    | :-:         |
-| BaseBleedingDuration   | 200 Ticks   |
-| BleedingDurationPerLvL | 20 Ticks    |
-| BaseBleedingRange      | 3 Blocks    |
-| BleedingRangePerLvL    | 1 Block     |
-| BaseDashDuration       | 50 Ticks    |
-| BaseDashDuration       | 50 Ticks    |
-SoulsBaseCap = 625
-SoulsCapScaling = 1.0
-SoulsCapFactor = 44
-SoulReapingScaling = 1.0
-MobSoulsDropScaling = 1.0
-TotalSoulsExperienceScaling = 1.0
-MobSoulExperienceScaling = 1.0
-ConversionMap {
-```
+
+ConversionMap:
   EnderPearl = 840
   EyeOfEnder = 1440
 ```
+|                        |             |
+| ---                    | :-:         |
+| SoulsBaseCap           | 625         |
+| SoulsCapScaling        | 1.0         |
+| SoulsCapFactor         | 44          |
+| SoulReapingScaling     | 1.0         |
+| MobSoulsDropScaling    | 1.0         |
+| TotalSoulsExperienceScaling| 1.0         |
+| MobSoulExperienceScaling| 1.0         |
+
 }
 ***
 
@@ -51,4 +45,10 @@ N/A
 *** 
 
 ### Special Notes:
-Cooldown of 20 ticks after end of dash
+Souls are stored by tool. 
+There are MobSouls and HigherSouls, MobSouls decay. 
+Decaying happens once every 240 seconds
+[SoulReaping] remaining percent are chance based bonus reap. 
+[Drops] the remaining percent are chance based bonus loot.
+[Drops] adds more looting
+However [Experience] increases ALL EXP Gain.
