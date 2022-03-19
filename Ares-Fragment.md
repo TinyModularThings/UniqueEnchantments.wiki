@@ -19,10 +19,10 @@ Chance increases with Player level but the tool consumes more durability
 ```
 [DamageFactor] = ln(1+sqrt(PlayerLevel*Level^2)*(1+(EnemyArmor+EnemyToughness*2.5)*ArmorPercentage)) / (100*AttackSpeed)
 [MaxRolls] = floor(sqrt(Level*PlayerLevel)*RollsLevelScaling)+ BaseRolls
-[PosRolls] = Random(MaxRolls, 1)
+[PosRolls] = Random(MaxRolls, floor(sqrt(Level)))
 [NegRolls] = MaxRolls - [PosRolls] 
 [Damage] *= (1 * (1+[DamageFactor] * [PosRolls])) / (1+[DamageFactor] * [NegRolls]) 
-[Durability] -= ceil((sqrt(abs(PosRolls-NegRolls) / (DurabilityReductionScaling^(1+(Level/100))) * (((PosRolls*DurabilityDistributionFactor^-1) - (NegRolls*DurabilityDistributionFactor)) / DurabilityAntiScaling))/AttackSpeed)
+[Durability] -= ceil(sqrt(abs([PosRolls]-sqrt([NegRolls])))*AttackSpeed) * (([PosRolls]-sqrt([NegRolls]))/abs([PosRolls]-sqrt([NegRolls]))) 
 ```
 
 |                              |             |
@@ -43,3 +43,4 @@ Berserker, Alchemist's Grace, Mending, Ender Mending
 
 ### Special Notes:
 This will either multiply or divide your Damage dealt.
+When there are more positive than negative Rolls, the attack will be a crit.
