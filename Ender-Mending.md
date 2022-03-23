@@ -7,7 +7,7 @@ If the Cache is filled to a certain extent it will start distributing Experience
 
 |             |                  |
 | ---         | :-:              |
-| Max. Level: | 5                |
+| Max. Level: | 3                |
 | Treasure:   | Yes              |
 | Rarity:     | Very_rare        |
 | Equipable:  | non-Armor Durability |
