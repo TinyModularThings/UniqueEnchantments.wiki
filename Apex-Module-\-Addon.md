@@ -10,6 +10,9 @@ Your item to enchant has to be in the top Chest, in the first slot.
 You'll find the Bases and Catalyst Costs in each Enchantment Entry.  
 Bases go into the Top Chest, starting with the 2nd slot.  
 Catalysts have to be in each Chest on the Side.  
+Once everything is in place, you need to use End Crystal Item on the Chest.  
+If the Crystal spawns it is successful.  
+If it does not, there is an issue with either recipe or structure and further Information can be found in the log file.
 ![](https://i.imgur.com/i5bRp9M.png)
 
 The Enchantments it includes are:  
