@@ -52,6 +52,7 @@
 [[Ambrosia]]  
 [[Anemoi Fragment]]  
 [[Climber]]  
+[[Demeter's Blessing]]  
 [[Demeter's Soul]]  
 [[Essence of Slime]]  
 [[Famine's Odium]]  
