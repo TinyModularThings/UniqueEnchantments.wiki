@@ -1,7 +1,7 @@
 ## Effect:
-Distributes all experience gain to all active Items with certain Enchantments.  
+Mending with extra effects.
 Exceeding Experience will be stored in a Cache.  
-If the Cache is filled to a certain extent it will start distributing Experience to any Item in Default Player Inventory with Mending the specified Enchantments.
+If the Cache is filled to a certain extent it will start distributing Experience to any Item in Default Player Inventory with Mending the specified Enchantments in an interval.
 
 ***
 
