@@ -34,7 +34,7 @@ Fall Damage no longer bypasses it
 ***
 
 ### Incompatible:
-Nature's Grace
+Nature's Grace, Vitae
 
 *** 
 
