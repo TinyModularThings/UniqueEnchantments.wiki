@@ -13,7 +13,7 @@ Reduces all incoming Damage.
 ### Formula: 
 
 ```
-[DamageReceived] *= 1/(log10(1000+LevelScaling*Level^2)-2)
+[DamageReceived] *= 1/(log10(10+sqrt(LevelScaling*Level))) 
 ```
 
 |                        |             |
