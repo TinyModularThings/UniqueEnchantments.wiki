@@ -18,7 +18,7 @@ Increases damage against protected Entities
 
 ### Formula: 
 ```
-[CurrentHealthDamage] +=  ln(1+sqrt((Armor+Toughness*2.5)*EnemyHealth*PlayerLevel)*Level*DamageScaling) 
+[CurrentHealthDamage] +=  ln(1+sqrt((Armor+Toughness*2.5)*EnemyHealth*PlayerLevel*Level)*DamageScaling) 
 [DurabilityPerHit] -= ceil(log(1+Level * [CurrentHealthDamage]) * DurabilityScaling)
 ```
 |                        |             |
@@ -58,7 +58,7 @@ Increases damage against protected Entities
 
 ### Formula: 
 ```
-[CurrentHealthDamage] +=  ln(1+sqrt((Armor+Toughness*2.5)*EnemyHealth)*PlayerLevel*Level*DamageScaling) 
+[CurrentHealthDamage] +=  ln(1+sqrt((Armor+Toughness*2.5)*EnemyHealth*PlayerLevel*Level)*DamageScaling) 
 [DurabilityPerHit] -= ceil(log(1+Level * [CurrentHealthDamage]) * DurabilityScaling)
 ```
 |                        |             |
