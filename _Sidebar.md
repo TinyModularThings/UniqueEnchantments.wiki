@@ -1,3 +1,8 @@
+[[Apex Enchanting]]  
+[[Misc Features]]  
+[[Attributes]]  
+[[Vanilla Changes]]  
+
 ### [[Weapon]]
 [[Alchemist's Grace]]  
 [[Ameliorated Bane of Arthropod]]  
