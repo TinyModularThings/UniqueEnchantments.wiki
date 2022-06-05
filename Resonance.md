@@ -40,7 +40,7 @@ N/A
 
 ### Special Notes:
 Plays a Sound at the Ores location.  
-If you have Treasurer's Eyes equipped, it'll show you their location.
+If you have [Treasurer's Eyes](https://github.com/TinyModularThings/UniqueEnchantments/wiki/Treasurer%27s-Eyes) equipped, it'll show you their location.
 </details>
 
 
@@ -86,5 +86,5 @@ N/A
 
 ### Special Notes:
 Plays a Sound at the Ores location.  
-If you have Treasurer's Eyes equipped, it'll show you their location.
+If you have [Treasurer's Eyes](https://github.com/TinyModularThings/UniqueEnchantments/wiki/Treasurer%27s-Eyes) equipped, it'll show you their location.
 </details>
