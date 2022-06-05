@@ -37,6 +37,7 @@ Exceeding Hunger will be stored
 | BaseNourishment        | 2           |
 | BonusNourishmentPerLvL | 1           |
 | BonusSaturation        | 2           |
+| TranscendedStorageScaling | 900.0    |
 
 ***
 
