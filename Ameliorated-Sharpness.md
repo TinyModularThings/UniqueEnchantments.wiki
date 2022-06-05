@@ -14,7 +14,7 @@ Deals increased damage proportional to items' attack damage
 | Max. Level: | 5                |
 | Transcending: | 300            |
 | Treasure:   | Yes              |
-| Rarity:     | Rare             |
+| Rarity:     | Very_Rare        |
 | Equipable:  | Weapon, Axe      |
 | Tradeable:  | False            |
 
