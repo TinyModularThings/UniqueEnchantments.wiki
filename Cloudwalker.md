@@ -3,7 +3,7 @@
 
 ## Effect:
 Shifting will change between Modes. When active you can no longer fall.
-This consumes Durability per second.
+This consumes Durability every interval/frequency.
 
 ## Transcend:
 Duration is now infinite. Frequency increased
