@@ -2,7 +2,7 @@
 <summary>1.16+ Post-Transcended Update</summary>
 
 ## Effect:
-Non-hostile Entities in your area will be continuously damaged
+Hostile Entities in your area will be continuously damaged
 
 ***
 
