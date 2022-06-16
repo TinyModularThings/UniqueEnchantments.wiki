@@ -39,7 +39,7 @@ N/A
 *** 
 
 ### Special Notes:
-N/A
+Will only affect entities that do not have any potion effect active
 </details>
 
 
