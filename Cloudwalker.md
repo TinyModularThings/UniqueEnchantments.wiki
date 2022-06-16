@@ -2,7 +2,8 @@
 <summary>1.16+ Post-Transcended Update</summary>
 
 ## Effect:
-Shifting will change between Modes. When active you can no longer fall.
+Shifting will change between Modes.  
+When active you can no longer fall.  
 This consumes Durability every interval/frequency.
 
 ## Transcend:
