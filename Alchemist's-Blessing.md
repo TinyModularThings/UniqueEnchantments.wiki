@@ -2,7 +2,7 @@
 <summary>1.16+ Post-Transcended Update</summary>
 
 ## Effect:
-Shift-Rightclicking an Anvil will consume all of your Redstone in your Inventory. Requires a Beam of Light, transmutates Items on thus Beam. This Action consumes Redstone.
+Shift-Rightclicking an Anvil will consume all of your Redstone in your Inventory. Requires a beacon, transmutates Items on thus Beam. This Action consumes Redstone.
 
 ***
 
