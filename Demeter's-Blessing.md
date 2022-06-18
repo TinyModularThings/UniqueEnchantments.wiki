@@ -12,7 +12,8 @@ Will gain durability from tilling, but lose from harvesting.
 | Max. Level: | 2                |
 | Treasure:   | No               |
 | Rarity:     | Very_Rare        |
-| Equipable:  | Hoe |
+| Equipable:  | Hoe              |
+| Tradeable:  | True             |
 
 ***
 
