@@ -40,6 +40,10 @@ Additionally to existing effect, also increases damage against targets in water
 Incompatible with Sharpness
 ```
 ---
+## Infinity
+```
+Infinity can be applied on an empty bucket, causing it to never fill
+```
 ## Thorns
 ```
 Can now be applied on all armor pieces
