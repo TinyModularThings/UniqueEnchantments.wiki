@@ -44,6 +44,7 @@ Incompatible with Sharpness
 ```
 Infinity can be applied on an empty bucket, causing it to never fill
 ```
+---
 ## Thorns
 ```
 Can now be applied on all armor pieces
