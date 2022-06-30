@@ -62,7 +62,7 @@ However lets go through it!
 ``"lock"`` if set to true, it will lock the item from being used again in an Fusion Enchanting, there are however mechanics to remove the lock again  
 ``"output"`` the enchantment that should be created  
 ``"output_mode"`` the calculation mode, options are:
-- sum(collective level of Bases, e.g. 1+2+3+4 = 10)
-- average(the average level of Bases, e.g. (3+2+3+4)/4 = 3)
-- max(the lowest level of a Base used, e.g. 2+3+4+4 = 2)
-- mul(levels of Bases multiplied, e.g. 1*2*3*4 = 24)
+- sum(collective level of Bases, e.g. ``1+2+3+4 = 10``)
+- average(the average level of Bases, e.g. ``(3+2+3+4)/4 = 3``)
+- max(the lowest level of a Base used, e.g. ``2+3+4+4 = 2``)
+- mul(levels of Bases multiplied, e.g. ``1*2*3*4 = 24``)
