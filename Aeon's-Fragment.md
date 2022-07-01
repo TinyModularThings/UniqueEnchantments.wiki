@@ -29,7 +29,7 @@ Throwing a Trident will accelerate time around the area of impact. Trident has t
 16x Heart of the Sea
 128x Obsidian
 6x Sponge
-4x Potion(Speed, 1)
+4x Potion(Speed, 2)
 4x Block of Netherite
 2x Enchanted Golden Apple
 ```
