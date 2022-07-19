@@ -27,7 +27,7 @@ Duration is now infinite. Frequency increased
 #### Normal
 ```
 [Duration] = (BaseDuration + BonusDurationPerLvL * Level)*((3+LevitationLevel)*hasLevitation + 1) {Ticks}
-[DurabilityLoss] = (20*sqrt(level))/(1+LevitationLevel)
+[DurabilityLossFrequency] = (20*sqrt(level))/(1+LevitationLevel) 
 ```
 
 #### Transcended
