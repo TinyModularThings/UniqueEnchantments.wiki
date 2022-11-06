@@ -27,6 +27,7 @@ Shift-rightclick to blocks, to then mine blocks between them.
 1x Conduit
 4x Netherite Block
 256x Dirt
+1x Elytra
 ```
 
 ### Bases
