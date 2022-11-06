@@ -1,5 +1,5 @@
 Enchantment Name | Method Description | Chance | Level Range
-
+___
 Grimoire [Non-Player Entity slain has to have at least 10 separate Enchantments across Gear] 3% [3-5]
 
 
