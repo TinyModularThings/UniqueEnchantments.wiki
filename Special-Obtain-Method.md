@@ -4,7 +4,7 @@ Grimoire [Non-Player Entity slain has to have at least 10 separate Enchantments 
 
 
 
-Phoenix's Blessing [Slay an entity that was revived by a Totem of Undying within 10 seconds] 1% [1]
+Phoenix's Blessing [Slay an entity that has an active Absorption effect] 1% [1]
 
 
 
