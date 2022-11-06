@@ -2,6 +2,7 @@
 [[Misc Features]]  
 [[Attributes]]  
 [[Vanilla Changes]]  
+[[Special Obtain Method]]
 
 ### [[Weapon]]
 [[Alchemist's Grace]]  
@@ -47,6 +48,7 @@
 
 ### [[Curses]]
 [[Death's Odium]]  
+[[Combo Star]]  
 [[Grimoire]]  
 [[Pestilence's Odium]]
 
@@ -95,4 +97,6 @@
 [[Absolute Protection]]  
 [[Aeon's Fragment]]  
 [[Blessed Blade]]  
+[[Gaia's Fragment]]  
+[[Pickaxe 404]]  
 [[Second Life]]  
