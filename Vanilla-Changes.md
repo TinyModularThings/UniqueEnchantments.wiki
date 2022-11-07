@@ -1,6 +1,17 @@
+## Resistance Potion Adjustment
+```
+damage * ((0.85^level)-0.05)
+```
+---
 ## Protection Damage Reduction
 ```
 damage/sqrt(1+0.75*numProtection)  
+
+Protection: numProtection = 1 * level
+BlastProtection: numProtection = 2 * level
+FireProtection: numProtection = 2 * level
+ProjectileProtection: numProtection = 2 * level
+FeatherFalling: numProtection = 3 * level
 ```
 ---
 ## Protection
