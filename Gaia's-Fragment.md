@@ -1,5 +1,5 @@
 ## Effect:
-Shift-rightclick to blocks, to then mine blocks between them.
+Shift-rightclick 2 blocks, to then mine all blocks in range.
 
 ***
 
