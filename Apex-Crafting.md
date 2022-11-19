@@ -5,7 +5,7 @@ Apex Crafting requires "Bases" and "Catalysts".
 The chest on the very top contains the item you want to enchant and all "Bases", with the item to enchant always being in the first slot.  
 The chests on the side are all individually filled with "Catalysts", EACH chest needs the mentioned "Catalysts".  
 
-Once you're sure your "Bases" and "Catalysts" are correct, use an ***"End Crystal"*** on the Chest at the very top.  
+Once you're sure your "Bases" and "Catalysts" are correct, use an ***"End Crystal"*** on the Chest at the very top(if something is incorrect, check your logs).  
 An Animation start playing (be aware, hitting any of the crystal can still cause explosions).  
 After thus Animation, the Chest at the very top will now have your item you wanted to enchant, with said Enchantment.  
 
