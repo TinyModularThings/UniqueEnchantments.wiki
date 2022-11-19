@@ -40,6 +40,8 @@ War's Odium [Lifeleech (Restores Health upon killing)] {Weapon}
 [Heal] (flat) += log10(1+points)*random
 ```
 
+## This Feature is available with Unique Enchantments Base
+
 You need the following Structure:  
 ![area_render_4_](https://user-images.githubusercontent.com/25128633/202866706-13e3dec9-bf6b-4768-8149-1a571d869b66.png)
 
