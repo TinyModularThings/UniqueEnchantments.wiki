@@ -70,3 +70,4 @@ OutputMode defines how the output enchantment level should be calculated. Option
 Add results the sum of levels used by "Bases".  
 Average results the average level rounded down used by "Bases".  
 Min results the lowest level used by "Bases".  
+Mul results in Enchantment levels of all "Bases" being multiplied with each other.  
