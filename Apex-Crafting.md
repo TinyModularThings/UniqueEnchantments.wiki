@@ -66,7 +66,7 @@ Datapack Path: ``data/uniqueapex/recipes/name.json``
 "enchantments" are the Enchantments to consume(also known as "Bases"), the level indicates the minimum level the enchantment has to be  
 Lock will prevent the item from being used in yet another Apex Crafting Process as Receiver.  (Lock can be removed with Rabbit Foots in the Anvil)  
 Max allows to limit the maximum amount of Enchantments that can be active at once for an item that received said Enchantment by this craft.  
-OutputMode defines how the output enchantment level should be calculated. Options are: "add", "average", "min"  
+OutputMode defines how the output enchantment level should be calculated. Multiple options:    
 Add results the sum of levels used by "Bases".  
 Average results the average level rounded down used by "Bases".  
 Min results the lowest level used by "Bases".  
