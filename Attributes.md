@@ -39,3 +39,13 @@ Thick Pick [Increased Mining Speed] {Tool}
 War's Odium [Lifeleech (Restores Health upon killing)] {Weapon}
 [Heal] (flat) += log10(1+points)*random
 ```
+
+You need the following Structure:  
+![area_render_4_](https://user-images.githubusercontent.com/25128633/202866706-13e3dec9-bf6b-4768-8149-1a571d869b66.png)
+
+As seen above certain Enchantments grant certain "Attributes", to increase a certain Attribute you need for one the Structure and (multiple) of said Enchantments via Enchanted Books.  
+The item that should receive said Attributes has to be in the ItemFrame.  
+The process will be initiated by using a Bell against the Conduit.  
+Continue by dropping the Enchanted Books ON TOP of the Conduit.  
+In an interval Enchanted Books will consumed, regardless whether they have applicable Enchantments or not.  
+It will continue ticking until the Conduit will be unloaded or broken.  
