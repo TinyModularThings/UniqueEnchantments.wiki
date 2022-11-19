@@ -12,7 +12,7 @@ Using 14x Power 4, will grant you 1x Power 5.
 
 You will also need a bit of experience for this process, these cost scale with multiple factors, most notably Rarity.  
 However while initiating you will be notified if you do not have enough EXP (it uses Experience Points, not Experience Levels).  
-To now initiate the process you have to interact with the chest at the very top with a Totem of Undying.  
+To now initiate the process you have to interact with the chest at the very top with a ***Totem of Undying***.  
 
 # Mathematical Explanation:  
 The general formula for the points an enchantment is worth is: ``4^level``
