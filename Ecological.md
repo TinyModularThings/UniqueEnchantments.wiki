@@ -36,6 +36,8 @@ Warrior's Grace, Mending, Ender Mending, Ender Marksmen, Infinity
 
 ### Special Notes:
 The Frequency can't get below 0.1, which would equal to 10 Durability per second
+
+"/data/uniquee/tags/blocks/ecological.json" to change whitelisted blocks.  
 </details>
 
 
