@@ -1,4 +1,3 @@
-[[Apex Enchanting]]  
 [[Misc Features]]  
 [[Attributes]]  
 [[Vanilla Changes]]  
@@ -93,6 +92,8 @@
 [[War's Odium]]  
 
 ## [[Apex Module \ Addon]]  
+[[Apex Crafting]]  
+[[Apex Upgrading]]  
 
 [[Absolute Protection]]  
 [[Aeon's Fragment]]  
