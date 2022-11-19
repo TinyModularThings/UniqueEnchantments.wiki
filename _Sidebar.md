@@ -1,7 +1,8 @@
 [[Misc Features]]  
 [[Attributes]]  
 [[Vanilla Changes]]  
-[[Special Obtain Method]]
+[[Special Obtain Method]]  
+[[Configuration]]  
 
 ### [[Weapon]]
 [[Alchemist's Grace]]  
