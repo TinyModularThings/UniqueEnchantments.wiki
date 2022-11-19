@@ -15,6 +15,8 @@ And some can prevent you from giving an item yet another Apex Crafting. (Can be 
 
 # Creating an Apex Crafting Recipe
 
+Datapack Path: ``data/uniqueapex/recipes/name.json``
+
 ```json
 {
     "type": "uniqueapex:fusion",
@@ -55,7 +57,7 @@ And some can prevent you from giving an item yet another Apex Crafting. (Can be 
         {"type":"minecraft:mending","level":1}
     ],
     "lock": true,
-    "max": x
+    "max": 5
     "output": "uniqueapex:aeons_fragment",
     "output_mode":"average"
 }
