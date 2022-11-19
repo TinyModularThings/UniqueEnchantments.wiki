@@ -13,7 +13,7 @@ Catalysts have to be in each Chest on the Side.
 Once everything is in place, you need to use End Crystal Item on the Chest.  
 If the Crystal spawns it is successful.  
 If it does not, there is an issue with either recipe or structure and further Information can be found in the log file.
-![](https://i.imgur.com/i5bRp9M.png)
+![apex_structure](https://user-images.githubusercontent.com/25128633/202860795-7d69db5d-4c14-45ed-a0fe-21a1ff3014c8.png)
 
 The Enchantments it includes are:  
 [[Absolute Protection]]  
