@@ -19,7 +19,7 @@ Grants you more Health.
 ### Formula: 
 
 ```
-[Health] += sqrt((Level*PlayerLevel*LevelScaling)/100)
+[Health] += ln(1+level*(BaseValue+PlayerLevel*LevelScaling))
 ```
 
 |                        |             |
