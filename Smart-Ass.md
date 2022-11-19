@@ -36,6 +36,8 @@ N/A
 
 ### Special Notes:
 Will only check blocks above
+
+"/data/uniquee/tags/blocks/smart_ass.json" to whitelist blocks to be affected.
 </details>
 
 
