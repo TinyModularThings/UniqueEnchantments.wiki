@@ -1,5 +1,5 @@
 ## Effect:
-Reduces all incoming Damage. 
+Slightly decreases the Use cooldown of items
 
 ***
 
@@ -13,33 +13,34 @@ Reduces all incoming Damage.
 ### Formula: 
 
 ```
-[DamageReceived] *= 1/(log10(10+sqrt(LevelScaling*Level))) 
+[Gauge] += Level*LevelScaling
+[GaugeRequired] = GaugeRequirement
+[Cooldown] -= Random(0-3)
 ```
 
 |                        |             |
 | ---                    | :-:         |
 | LevelScaling           | 1.0         |
-
+| GaugeRequirement       | 500         |
 ***
 
 ### Catalysts:
 ```
-4x Enchanted Golden Apple
-32x Shulker Shell
-1x Shield
-128x Crying Obsidian 
+256x Ender Pearl
+1x Nether Star
+2x Potion Haste 2
 ```
 
 ### Bases
 ```
-Protection [Any]
-Blast Protection [Any]
-Fire Protection [Any]
-Projectile Protection [Any]
+Efficiency [5]
+Mending [2] (no this is not a mistake)
+Power [5]
+Unbreaking [3]
 ```
 
 ### Calculation:
-``lowest level of Bases used ``
+``sum ``
 ***
 
 ### Incompatible:
