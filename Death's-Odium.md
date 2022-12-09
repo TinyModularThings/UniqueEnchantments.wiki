@@ -19,7 +19,7 @@ Thus health will be infused into one of your active Items with this Curse. Which
 ### Formula: 
 ```
 [HP Left] *= 0.95^deaths
-[Stacks] = 10+TotalLevel
+[MaxStacks] = 10+TotalLevel
 [HealthInfused] += sqrt(MaxHealthOnDeath*0.3*random(0,100)/100)
 [Health] *= 1+TotalHealthInfusedOnItem/100
 ```
