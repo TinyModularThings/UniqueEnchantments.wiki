@@ -1,5 +1,6 @@
 <details>
 <summary>1.16+ Post-Transcended Update</summary>
+
 ## Effect:
 Dieing while having this Curse in your active Slots will cause you to lose health.  
 Thus health will be infused into one of your active Items with this Curse. Which will grant Health while wearing/holding.  
@@ -44,6 +45,7 @@ This can not be reverted, without editing Player NBT ``curse_disabled`` and sett
 
 <details>
 <summary>1.12.2</summary>
+
 ## Effect:
 Dieing while having this Curse in your inventory will cause you to lose 1 Max HP.
 
