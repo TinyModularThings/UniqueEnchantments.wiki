@@ -23,7 +23,7 @@ Situation, you want 1x Power 6.
 To reach Power 6 in this situation, you'd need 4x Power 5 to have the required Points(4096/1024 = 4).  
 
 Situation, you have amassed many books and want to combine these for higher level enchantments, to be exact 27x Power 4.  
-1^4 = 256  
+4^4 = 256  
 256 * 27 = 6912  
 How does it now figure out which level to grant? Formula: ``floor(log4(totalPoints)) = level``  
 ``floor`` means it will always round DOWN (4.6 -> 4).  
