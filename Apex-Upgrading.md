@@ -2,9 +2,11 @@ First you'll need this structure:
 ![apex_structure](https://user-images.githubusercontent.com/25128633/202860795-7d69db5d-4c14-45ed-a0fe-21a1ff3014c8.png)  
 
 For this method you only need the Chest on the very top (the other Chests still have to be present, to be detected as correct Structure).  
-You can only upgrade ONE Enchantment at once. Fill the Chest with Enchanted Books you want to use for this process.  
+You can only upgrade ONE Enchantment at once.  
+Put the item to enchant in the first slot and fill the Chest with Enchanted Books you want to use for this process.  
 The Enchantment that will be upgraded is the one with the highest Collective Level.  
-It will calculate all Enchantments down to how many Level 1 Books you'd have of said Enchantment and scale it up, to increase a level you need 4 of the same level.  
+It will calculate all Enchantments down to how many Level 1 Books you'd have of said Enchantment and scale it up.  
+To increase a level you need 4 of the same level.  
 This means:  
 Using 4x Power 5, will grant you 1x Power 6.  
 Using 16x Power 4, will grant you 1x Power 6.  
