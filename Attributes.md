@@ -6,7 +6,7 @@ Ares Fragment [Increased Critical dmg] {Weapon}
 [CritDamage] (Total) *= (-0.5+sqrt(0.25+points))/100
  
 Death's Odium [%current Health bonus dmg] {Weapon} 
-[Damage] (flat) += targetHealth * sqrt(-0.5+sqrt(0.25+points))
+[Damage] (flat) += targetHealth/100 * sqrt(-0.5+sqrt(0.25+points))
 
 Famine's Odium [chance to apply any negative Potion Effects on Target] {Weapon}
 [Chance] = (-0.5+sqrt(0.25+points))/100
