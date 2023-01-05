@@ -24,6 +24,7 @@ Grants you more Health.
 
 |                        |             |
 | ---                    | :-:         |
+| BaseValue              | 0.0         |
 | LevelScaling           | 1.0         |
 
 ***
