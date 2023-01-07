@@ -2,7 +2,7 @@
 <summary>1.16+ Post-Transcended Update</summary>
 
 ## Effect:
-When died, will resurrect you with full Health and Hunger. Also grants 30 seconds of Regen, nearby enemies will be set on fire
+Upon resurrection by Totem, grants you full Health and Hunger. Also grants 30 seconds of Regen, nearby enemies will be set on fire
 
 ## Transcend:
 Upon Ressurection, grants you "eternal flame" effect, under which you are invulnerable
