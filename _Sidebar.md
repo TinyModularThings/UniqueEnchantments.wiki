@@ -1,5 +1,5 @@
 [[Misc Features]]  
-[[Attributes]]  
+[[Modifier]]  
 [[Vanilla Changes]]  
 [[Special Obtain Method]]  
 [[Configuration]]  
