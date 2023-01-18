@@ -14,7 +14,7 @@ Famine's Odium [chance to apply any negative Potion Effects on Target] {Weapon}
 Grimoire [Chance to not use Durability] {Durability} 
 [Chance] = sqrt(points)/100
 
-Ifrit's Judgement [Looting/Fortune/Luck Level increase] {Any} 
+Ifrit's Judgement [Looting/Luck Level increase] {Any} 
 [Level] += floor(log4(1+combinedPoints))
 
 Lunatic Despair [Decreased Use Time] {Armor} 
@@ -45,9 +45,9 @@ War's Odium [Lifeleech (Restores Health upon killing)] {Weapon}
 You need the following Structure:  
 ![area_render_4_](https://user-images.githubusercontent.com/25128633/202866706-13e3dec9-bf6b-4768-8149-1a571d869b66.png)
 
-As seen above certain Enchantments grant certain "Attributes", to increase a certain Attribute you need for one the Structure and (multiple) of said Enchantments via Enchanted Books.  
-The item that should receive said Attributes has to be in the ItemFrame.  
-The process will be initiated by using a ***Bell*** against the Conduit.  
+As seen above certain Enchantments grant certain "Modifier", to increase a certain Attribute you need for one the Structure and (multiple) of said Enchantments via Enchanted Books.  
+The item that should receive said Modifier has to be in the ItemFrame.  
+The process will be initiated by using a ***Bell*** against the ItemFrame.  
 Continue by dropping the Enchanted Books ON TOP of the Conduit.  
 In an interval Enchanted Books will consumed, regardless whether they have applicable Enchantments or not.  
 It will continue ticking until the Conduit will be unloaded or broken.  
