@@ -47,7 +47,7 @@ Making Efficiency less overpowered beyond level 5
 ## Impaling
 ```
 Can now be applied on Sword, Axe & Hoe
-Additionally to existing effect, also increases damage against targets in water
+Additionally to existing effect, also increases damage against targets in water, rain or bubbles
 Incompatible with Sharpness
 ```
 ---
