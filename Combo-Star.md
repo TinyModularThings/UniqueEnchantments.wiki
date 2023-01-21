@@ -19,7 +19,7 @@ Decreases damage dealt, but increases Critical Damage for every consecutive Crit
 ### Formula: 
 
 ```
-[Damage] *= DamageLossFactor^level
+[Damage] *= DamageLossFactor^combinedLevel
 [CritDamage] *= (1/[Damage]*CritDamageFactor)^(1+0.1*Counter*CounterMultiplier)
 [AttackSpeed] *= log(10+Counter*CounterMultiplier)
 [UseTime] /= log(10+Counter*CounterMultiplier)
