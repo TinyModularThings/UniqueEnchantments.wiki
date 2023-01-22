@@ -7,7 +7,7 @@ When active you can no longer fall.
 This consumes Durability every interval/frequency.
 
 ## Transcend:
-Duration is now infinite. Frequency increased
+Duration and Frequency increased
 
 ***
 
