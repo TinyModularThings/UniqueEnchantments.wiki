@@ -67,8 +67,8 @@ Using only vanilla Chest, such step is not possible(because a Vanilla Chest has 
     "maxLevel": 10 //defaults to 10
 }
 ```
-``ingredients`` is the item cost per Chest, this can be and is by default empty.
-``target`` is the enchantment in question to be upgraded.
-``xp`` is the base xp cost, which is added to the exp cost from calculation.
-``books`` how many copies of the Enchantment are required to upgrade it.
-``maxLevel`` the maximum level the enchantment can become by this.
+``ingredients`` is the item cost per Chest, this can be and is by default empty.  
+``target`` is the enchantment in question to be upgraded.  
+``xp`` is the base xp cost, which is added to the exp cost from calculation.  
+``books`` how many copies of the Enchantment are required to upgrade it.  
+``maxLevel`` the maximum level the enchantment can become by this.  
