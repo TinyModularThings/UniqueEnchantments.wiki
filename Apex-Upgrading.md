@@ -38,3 +38,37 @@ Situation, you want to know how many books you need, to reach lvl 5 with lvl 2 b
 ``4^2 = 16``  
 ``1024/16 = 64``  
 Using only vanilla Chest, such step is not possible(because a Vanilla Chest has 27 slots).  
+
+# Creating an Apex Upgrading Recipe
+```
+{
+    "type": "uniqueapex:fusion_upgrade",
+    "ingredients": [
+        {
+            "input": { "item" : "minecraft:stone" },
+            "amount": 64
+        },
+        {
+            "input": { "tags" : "forge:gems/quartz" },
+            "amount": 32
+        },
+        {
+            "input": { 
+		"type": "forge:nbt",
+		"item": "minecraft:potion",
+		"nbt": { "Potion": "minecraft:strong_regeneration"}
+	    },
+            "amount": 1
+        }
+    ]
+    "target": "minecraft:fortune",
+    "xp": 300, //Defaults to 0
+    "books": 2, //defaults to 4
+    "maxLevel": 10 //defaults to 10
+}
+```
+``ingredients`` is the item cost per Chest, this can be and is by default empty.
+``target`` is the enchantment in question to be upgraded.
+``xp`` is the base xp cost, which is added to the exp cost from calculation.
+``books`` how many copies of the Enchantment are required to upgrade it.
+``maxLevel`` the maximum level the enchantment can become by this.
